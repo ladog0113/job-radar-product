@@ -125,6 +125,32 @@
         "salt": "74b616f88d8f7b99b52db0a28a227ccf",
         "hash": "04a8f0d312d88bca35c7880b9181740c99a9a3d1aa077674ed2c22cf0469acee"
       }
+    },
+    {
+      "id": "r-6bbbe13406",
+      "name": "***",
+      "icon": "briefcase",
+      "image": null,
+      "created_at": "2026-12-16",
+      "roles": [
+        "backend",
+        "fullstack",
+        "pm",
+        "agent_dev"
+      ],
+      "domains": [
+        "fintech",
+        "ai"
+      ],
+      "keywords": [
+        "회계"
+      ],
+      "exclude": [],
+      "career_start": "2025-01-02",
+      "lock": {
+        "salt": "4940d266619a38fe579d42b78c48f996",
+        "hash": "49e0e528452b7c5ceb545fceecd752b7399d10cea65133b7f3dd61fc591b4ed9"
+      }
     }
   ]
 }
