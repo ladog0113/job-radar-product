@@ -1,79 +1,5 @@
 [
  {
-  "started_at": "2026-10-23T09:15:29+09:00",
-  "sources": [
-   {
-    "source": "wanted",
-    "label": "원티드",
-    "fetched": 0,
-    "matched": 0,
-    "new": 0,
-    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
-   },
-   {
-    "source": "saramin",
-    "label": "사람인",
-    "fetched": 610,
-    "matched": 54,
-    "new": 25,
-    "error": null
-   },
-   {
-    "source": "jobkorea",
-    "label": "잡코리아",
-    "fetched": 377,
-    "matched": 59,
-    "new": 5,
-    "error": null
-   },
-   {
-    "source": "jobplanet",
-    "label": "잡플래닛",
-    "fetched": 2,
-    "matched": 0,
-    "new": 0,
-    "error": null
-   },
-   {
-    "source": "jasoseol",
-    "label": "자소설닷컴",
-    "fetched": 20,
-    "matched": 0,
-    "new": 0,
-    "error": null
-   },
-   {
-    "source": "remember",
-    "label": "리멤버",
-    "fetched": 913,
-    "matched": 85,
-    "new": 10,
-    "error": null
-   },
-   {
-    "source": "catch",
-    "label": "캐치",
-    "fetched": 0,
-    "matched": 0,
-    "new": 0,
-    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
-   },
-   {
-    "source": "linkedin",
-    "label": "링크드인",
-    "fetched": 113,
-    "matched": 22,
-    "new": 3,
-    "error": null
-   }
-  ],
-  "details": {
-   "tried": 60,
-   "saved": 60
-  },
-  "finished_at": "2026-10-23T09:55:17+09:00"
- },
- {
   "started_at": "2026-10-24T09:09:11+09:00",
   "sources": [
    {
@@ -6799,5 +6725,124 @@
    "error": null
   },
   "finished_at": "2026-12-16T19:55:09+09:00"
+ },
+ {
+  "started_at": "2026-12-17T10:59:07+09:00",
+  "sources": [
+   {
+    "source": "wanted",
+    "label": "원티드",
+    "fetched": 0,
+    "matched": 0,
+    "new": 0,
+    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
+   },
+   {
+    "source": "saramin",
+    "label": "사람인",
+    "fetched": 788,
+    "matched": 167,
+    "new": 26,
+    "error": null
+   },
+   {
+    "source": "jobkorea",
+    "label": "잡코리아",
+    "fetched": 531,
+    "matched": 93,
+    "new": 23,
+    "error": null
+   },
+   {
+    "source": "jobplanet",
+    "label": "잡플래닛",
+    "fetched": 2,
+    "matched": 0,
+    "new": 0,
+    "error": null
+   },
+   {
+    "source": "jasoseol",
+    "label": "자소설닷컴",
+    "fetched": 20,
+    "matched": 0,
+    "new": 0,
+    "error": null
+   },
+   {
+    "source": "remember",
+    "label": "리멤버",
+    "fetched": 909,
+    "matched": 245,
+    "new": 18,
+    "error": null
+   },
+   {
+    "source": "catch",
+    "label": "캐치",
+    "fetched": 0,
+    "matched": 0,
+    "new": 0,
+    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
+   },
+   {
+    "source": "linkedin",
+    "label": "링크드인",
+    "fetched": 40,
+    "matched": 6,
+    "new": 2,
+    "error": null
+   }
+  ],
+  "rooms": 5,
+  "queries": [
+   "B2B 백엔드 개발자",
+   "핀테크 풀스택 개발자",
+   "AI PO",
+   "게임 UI/UX 디자이너",
+   "데이터 백엔드 개발자",
+   "AI 풀스택 개발자",
+   "LLM PO",
+   "콘텐츠 UI/UX 디자이너",
+   "모빌리티 백엔드 개발자",
+   "핀테크 PM",
+   "MLOps PO",
+   "B2B UI/UX 디자이너",
+   "B2B PM",
+   "AI 서비스 기획",
+   "MLOps UI/UX 디자이너",
+   "모빌리티 PM",
+   "개발자 플랫폼 백엔드 개발자",
+   "핀테크 AI 에이전트 개발자",
+   "LLM 서비스 기획",
+   "LLM UI/UX 디자이너",
+   "프롭테크 PM",
+   "헬스케어 백엔드 개발자",
+   "AI AI 에이전트 개발자",
+   "MLOps 서비스 기획",
+   "AI UI/UX 디자이너",
+   "콘텐츠 백엔드 개발자",
+   "금융 백엔드 개발자",
+   "에이전트 PM",
+   "데이터 UI/UX 디자이너",
+   "게임 백엔드 개발자",
+   "금융 풀스택 개발자",
+   "GPU PM",
+   "개발자 플랫폼 UI/UX 디자이너",
+   "에듀테크 백엔드 개발자",
+   "금융 PM",
+   "에이전트 PO"
+  ],
+  "details": {
+   "tried": 60,
+   "saved": 55
+  },
+  "jobplanet": {
+   "looked": 100,
+   "found": 68,
+   "failed": 0,
+   "error": null
+  },
+  "finished_at": "2026-12-17T12:14:14+09:00"
  }
 ]
