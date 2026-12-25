@@ -1,104 +1,5 @@
 [
  {
-  "started_at": "2026-10-27T22:17:02+09:00",
-  "sources": [
-   {
-    "source": "wanted",
-    "label": "원티드",
-    "fetched": 0,
-    "matched": 0,
-    "new": 0,
-    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
-   },
-   {
-    "source": "saramin",
-    "label": "사람인",
-    "fetched": 0,
-    "matched": 0,
-    "new": 0,
-    "error": "ConnectionError: ('Connection aborted.', RemoteDisconnected('Remote end closed connection without response'))"
-   },
-   {
-    "source": "jobkorea",
-    "label": "잡코리아",
-    "fetched": 242,
-    "matched": 21,
-    "new": 0,
-    "error": null
-   },
-   {
-    "source": "jobplanet",
-    "label": "잡플래닛",
-    "fetched": 9,
-    "matched": 0,
-    "new": 0,
-    "error": null
-   },
-   {
-    "source": "jasoseol",
-    "label": "자소설닷컴",
-    "fetched": 20,
-    "matched": 0,
-    "new": 0,
-    "error": null
-   },
-   {
-    "source": "remember",
-    "label": "리멤버",
-    "fetched": 490,
-    "matched": 28,
-    "new": 0,
-    "error": null
-   },
-   {
-    "source": "catch",
-    "label": "캐치",
-    "fetched": 0,
-    "matched": 0,
-    "new": 0,
-    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
-   },
-   {
-    "source": "linkedin",
-    "label": "링크드인",
-    "fetched": 31,
-    "matched": 2,
-    "new": 0,
-    "error": null
-   }
-  ],
-  "rooms": 1,
-  "queries": [
-   "AI 플랫폼",
-   "AI PM",
-   "LLM PM",
-   "MLOps PM",
-   "AI PO",
-   "LLM PO",
-   "MLOps PO",
-   "AI 서비스 기획",
-   "LLM 서비스 기획",
-   "MLOps 서비스 기획",
-   "에이전트 PM",
-   "GPU PM",
-   "에이전트 PO",
-   "GPU PO",
-   "에이전트 서비스 기획",
-   "GPU 서비스 기획"
-  ],
-  "details": {
-   "tried": 0,
-   "saved": 0
-  },
-  "jobplanet": {
-   "looked": 100,
-   "found": 81,
-   "failed": 0,
-   "error": null
-  },
-  "finished_at": "2026-10-27T23:05:33+09:00"
- },
- {
   "started_at": "2026-10-28T00:02:08+09:00",
   "sources": [
    {
@@ -7118,5 +7019,124 @@
    "error": null
   },
   "finished_at": "2026-12-24T12:37:09+09:00"
+ },
+ {
+  "started_at": "2026-12-25T10:59:37+09:00",
+  "sources": [
+   {
+    "source": "wanted",
+    "label": "원티드",
+    "fetched": 0,
+    "matched": 0,
+    "new": 0,
+    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
+   },
+   {
+    "source": "saramin",
+    "label": "사람인",
+    "fetched": 0,
+    "matched": 0,
+    "new": 0,
+    "error": "ConnectTimeout: HTTPSConnectionPool(host='www.saramin.co.kr', port=443): Max retries exceeded with url: /zf_user/search/recruit?searchword=%EA%B0%9C%EB%B0%9C%EC%9E%90%20%ED%94%8C%EB%9E%AB%ED%8F%BC%20%EB%B0%B1%EC%97%94%EB%93%9C%20%EA%B0%9C%EB%B0%9C%EC%9E%90&recruitSort=reg_dt&recruitPageCount=40 (Cau"
+   },
+   {
+    "source": "jobkorea",
+    "label": "잡코리아",
+    "fetched": 534,
+    "matched": 96,
+    "new": 2,
+    "error": null
+   },
+   {
+    "source": "jobplanet",
+    "label": "잡플래닛",
+    "fetched": 2,
+    "matched": 0,
+    "new": 0,
+    "error": null
+   },
+   {
+    "source": "jasoseol",
+    "label": "자소설닷컴",
+    "fetched": 16,
+    "matched": 0,
+    "new": 0,
+    "error": null
+   },
+   {
+    "source": "remember",
+    "label": "리멤버",
+    "fetched": 932,
+    "matched": 233,
+    "new": 4,
+    "error": null
+   },
+   {
+    "source": "catch",
+    "label": "캐치",
+    "fetched": 0,
+    "matched": 0,
+    "new": 0,
+    "error": "0건 수집: 검색 주소나 링크 패턴이 바뀌었을 수 있음"
+   },
+   {
+    "source": "linkedin",
+    "label": "링크드인",
+    "fetched": 88,
+    "matched": 16,
+    "new": 9,
+    "error": null
+   }
+  ],
+  "rooms": 5,
+  "queries": [
+   "개발자 플랫폼 백엔드 개발자",
+   "핀테크 AI 에이전트 개발자",
+   "LLM 서비스 기획",
+   "LLM UI/UX 디자이너",
+   "프롭테크 PM",
+   "헬스케어 백엔드 개발자",
+   "AI AI 에이전트 개발자",
+   "MLOps 서비스 기획",
+   "AI UI/UX 디자이너",
+   "콘텐츠 백엔드 개발자",
+   "금융 백엔드 개발자",
+   "에이전트 PM",
+   "데이터 UI/UX 디자이너",
+   "게임 백엔드 개발자",
+   "금융 풀스택 개발자",
+   "GPU PM",
+   "개발자 플랫폼 UI/UX 디자이너",
+   "에듀테크 백엔드 개발자",
+   "금융 PM",
+   "에이전트 PO",
+   "헬스케어 UI/UX 디자이너",
+   "B2B PO",
+   "프롭테크 백엔드 개발자",
+   "금융 AI 에이전트 개발자",
+   "GPU PO",
+   "핀테크 UI/UX 디자이너",
+   "모빌리티 PO",
+   "커머스 백엔드 개발자",
+   "에이전트 서비스 기획",
+   "커머스 프로덕트 디자이너",
+   "프롭테크 PO",
+   "AI 프론트엔드 개발자",
+   "GPU 서비스 기획",
+   "모빌리티 프로덕트 디자이너",
+   "AI PL",
+   "LLM 프론트엔드 개발자"
+  ],
+  "details": {
+   "tried": 60,
+   "saved": 34
+  },
+  "jobplanet": {
+   "looked": 100,
+   "found": 62,
+   "failed": 1,
+   "error": "RuntimeError: HTTP 403"
+  },
+  "finished_at": "2026-12-25T12:26:31+09:00"
  }
 ]
