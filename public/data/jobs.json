@@ -1,5 +1,421 @@
 [
  {
+  "id": "jobkorea:50576434",
+  "source": "jobkorea",
+  "title": "금융·공공 SI/SM 프리랜서(Java·PM/PL·아키텍트·인프라/DBA)",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력3년↑ 12",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50576434?Oem_Code=C1&logpath=1&stext=B2B+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=2a9cd53c7ac8b09fca0a8eb961e40a63",
+  "room_hits": {
+   "r-ai-platform-pm": {
+    "domains": [
+     "MLOps/AI 인프라"
+    ],
+    "score": 70
+   },
+   "r-43f75fe724": {
+    "domains": [
+     "MLOps/AI 인프라",
+     "핀테크/금융"
+    ],
+    "score": 80
+   },
+   "r-57b4bb4664": {
+    "domains": [
+     "MLOps/AI 인프라"
+    ],
+    "score": 70
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "핀테크/금융"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "B2B 백엔드 개발자"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 3,
+  "career_max": null,
+  "career_any": false,
+  "score": 80,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50595020",
+  "source": "jobkorea",
+  "title": "디지털트윈 및 플랫폼 WEB 백엔드(Back-End) 개발자 모집",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력5년↑ 12",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50595020?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=14&sc=630&traceId=d505e4692ff4ccf7500e87e061923c13",
+  "room_hits": {
+   "r-93de1a901b": {
+    "domains": [
+     "B2B/SaaS",
+     "프롭테크/공간"
+    ],
+    "score": 80
+   }
+  },
+  "queries": [
+   "개발자 플랫폼 백엔드 개발자",
+   "데이터 백엔드 개발자"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 5,
+  "career_max": null,
+  "career_any": false,
+  "score": 80,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50593474",
+  "source": "jobkorea",
+  "title": "[패스트솔루션] AI 코딩 도구 활용 풀스택 개발자 채용(경력)",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력",
+  "deadline": "상시채용",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50593474?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=5&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
+  "room_hits": {
+   "r-93de1a901b": {
+    "domains": [
+     "AI/ML",
+     "B2B/SaaS"
+    ],
+    "score": 80
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "AI 풀스택 개발자"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 1,
+  "career_max": null,
+  "career_any": false,
+  "score": 80,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50588224",
+  "source": "jobkorea",
+  "title": "[집도사] 마케팅 콘텐츠 디자이너 채용 (신입 가능·UI/UX·상세페이지)",
+  "company": "스크랩",
+  "location": "",
+  "career": "신입",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50588224?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=7&sc=630&traceId=f04476fa1b913b60c7f981898408d333",
+  "room_hits": {
+   "r-43f75fe724": {
+    "domains": [
+     "콘텐츠/미디어",
+     "핀테크/금융"
+    ],
+    "score": 80
+   }
+  },
+  "queries": [
+   "콘텐츠 UI/UX 디자이너"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 0,
+  "career_max": 1,
+  "career_any": false,
+  "score": 80,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50584145",
+  "source": "jobkorea",
+  "title": "AI 플랫폼 브랜딩·서비스 기획",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력3년↑ 12",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584145?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=15&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
+  "room_hits": {
+   "r-ai-platform-pm": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 80
+   },
+   "r-43f75fe724": {
+    "domains": [
+     "B2B/SaaS",
+     "AI/ML"
+    ],
+    "score": 80
+   },
+   "r-57b4bb4664": {
+    "domains": [
+     "AI/ML",
+     "B2B/SaaS"
+    ],
+    "score": 80
+   }
+  },
+  "queries": [
+   "AI 서비스 기획"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 3,
+  "career_max": null,
+  "career_any": false,
+  "score": 80,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "linkedin:4504668531",
+  "source": "linkedin",
+  "title": "[EnIT] Backend Developer - hmg-Event 플랫폼 DevOps 엔지니어",
+  "company": "Hyundai Autoever (현대오토에버)",
+  "location": "서울",
+  "career": "",
+  "deadline": "",
+  "url": "https://www.linkedin.com/jobs/view/4504668531/",
+  "room_hits": {
+   "r-93de1a901b": {
+    "domains": [
+     "B2B/SaaS",
+     "개발자 플랫폼"
+    ],
+    "score": 80
+   }
+  },
+  "queries": [
+   "mobility backend engineer"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": false,
+  "career_min": null,
+  "career_max": null,
+  "career_any": false,
+  "score": 80,
+  "company_key": "hyundaiautoever(현대오토에버)",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50593100",
+  "source": "jobkorea",
+  "title": "[퍼포먼스바이TBWA] AI 백엔드개발자(리더/경력)",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50593100?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=6&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
+  "room_hits": {
+   "r-93de1a901b": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "AI 백엔드 개발자"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": null,
+  "career_max": null,
+  "career_any": false,
+  "score": 70,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50595570",
+  "source": "jobkorea",
+  "title": "[다이퀘스트] AI 서비스 백엔드 개발자",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력5년↑ 12",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50595570?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=9&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
+  "room_hits": {
+   "r-93de1a901b": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "AI 백엔드 개발자"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 5,
+  "career_max": null,
+  "career_any": false,
+  "score": 70,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "jobkorea:50596561",
+  "source": "jobkorea",
+  "title": "AI LLM Agent 개발자 채용",
+  "company": "스크랩",
+  "location": "",
+  "career": "경력4년↑ 12",
+  "deadline": "",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50596561?Oem_Code=C1&logpath=1&stext=LLM+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=2&sc=630&traceId=1be83ebf04ae843ab0a181ad7568f827",
+  "room_hits": {
+   "r-6bbbe13406": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "LLM 백엔드 개발자"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": 4,
+  "career_max": null,
+  "career_any": false,
+  "score": 70,
+  "company_key": "스크랩",
+  "stale": false
+ },
+ {
+  "id": "linkedin:4496925703",
+  "source": "linkedin",
+  "title": "Healthcare Sales Executive (육아휴직 대체 계약직)",
+  "company": "UPS",
+  "location": "서울 인천 지역",
+  "career": "",
+  "deadline": "",
+  "url": "https://www.linkedin.com/jobs/view/4496925703/",
+  "room_hits": {
+   "r-43f75fe724": {
+    "domains": [
+     "헬스케어"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "healthcare account executive"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": null,
+  "career_max": null,
+  "career_any": false,
+  "score": 70,
+  "company_key": "ups",
+  "stale": false
+ },
+ {
+  "id": "linkedin:4496970582",
+  "source": "linkedin",
+  "title": "Healthcare Sales Executive (육아휴직 대체 계약직)",
+  "company": "UPS",
+  "location": "서울",
+  "career": "",
+  "deadline": "",
+  "url": "https://www.linkedin.com/jobs/view/4496970582/",
+  "room_hits": {
+   "r-43f75fe724": {
+    "domains": [
+     "헬스케어"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "healthcare account executive"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": null,
+  "career_max": null,
+  "career_any": false,
+  "score": 70,
+  "company_key": "ups",
+  "stale": false
+ },
+ {
+  "id": "linkedin:4503644091",
+  "source": "linkedin",
+  "title": "Forward Deployed Engineer (AI 에이전트 개발자, 3–7년), Seoul: One Conversation, Several AI Companies",
+  "company": "Harper",
+  "location": "서울, 대한민국",
+  "career": "",
+  "deadline": "",
+  "url": "https://www.linkedin.com/jobs/view/4503644091/",
+  "room_hits": {
+   "r-6bbbe13406": {
+    "domains": [
+     "AI/ML"
+    ],
+    "score": 70
+   }
+  },
+  "queries": [
+   "LLM backend engineer"
+  ],
+  "first_seen": "2026-12-26",
+  "last_seen": "2026-12-26",
+  "has_detail": true,
+  "career_min": null,
+  "career_max": null,
+  "career_any": false,
+  "score": 70,
+  "company_key": "harper",
+  "stale": false
+ },
+ {
   "id": "linkedin:4502500597",
   "source": "linkedin",
   "title": "AI Infrastructure Sales (GPU Servers)",
@@ -140,7 +556,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362880?curationLocation=job_posting_tab&source=step_up_position&postQuerySessionId=de008e93-193d-4146-8a0d-a50c9d8bc391&channel=step_up_position&jdViewSource=step_up_position",
+  "url": "https://career.rememberapp.co.kr/job/posting/362880?curationLocation=job_posting_tab&source=step_up_position&postQuerySessionId=f4e20f8e-6491-4609-9f05-5b26cc7ea138&channel=step_up_position&jdViewSource=step_up_position",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -152,18 +568,26 @@
   "queries": [
    "AI AI 에이전트 개발자",
    "AI UI/UX 디자이너",
+   "B2B 백엔드 개발자",
    "GPU PO",
    "LLM 서비스 기획",
+   "MLOps UI/UX 디자이너",
    "개발자 플랫폼 백엔드 개발자",
    "게임 백엔드 개발자",
    "금융 AI 에이전트 개발자",
    "데이터 UI/UX 디자이너",
    "에듀테크 백엔드 개발자",
    "에이전트 PM",
-   "핀테크 UI/UX 디자이너"
+   "커머스 UI/UX 디자이너",
+   "핀테크 PM",
+   "핀테크 UI/UX 디자이너",
+   "핀테크 백엔드 개발자",
+   "핀테크 풀스택 개발자",
+   "항공우주",
+   "회계"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -180,7 +604,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362864?curationLocation=job_posting_tab&source=mid_salary_position&postQuerySessionId=1faae1b2-922f-433b-beb5-0516c9286615&channel=mid_salary_position&jdViewSource=mid_salary_position",
+  "url": "https://career.rememberapp.co.kr/job/posting/362864?curationLocation=job_posting_tab&source=leader_position&postQuerySessionId=60e50a9c-735c-43f5-9b83-92229d5c2865&channel=leader_position&jdViewSource=leader_position",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -210,24 +634,41 @@
   "queries": [
    "AI AI 에이전트 개발자",
    "AI PL",
+   "AI PM",
+   "AI 서비스 기획",
+   "AI 풀스택 개발자",
+   "B2B PM",
    "B2B PO",
    "GPU PM",
    "GPU 서비스 기획",
+   "LLM PM",
+   "LLM PO",
+   "LLM UI/UX 디자이너",
    "LLM 프론트엔드 개발자",
+   "MLOps PO",
    "개발자 플랫폼 UI/UX 디자이너",
+   "게임 UI/UX 디자이너",
    "금융 PM",
    "금융 백엔드 개발자",
    "금융 풀스택 개발자",
+   "데이터 백엔드 개발자",
+   "모빌리티 PM",
+   "모빌리티 UI/UX 디자이너",
    "모빌리티 프로덕트 디자이너",
+   "방산",
+   "수처리",
+   "에듀테크 UI/UX 디자이너",
    "에이전트 서비스 기획",
    "커머스 프로덕트 디자이너",
+   "콘텐츠 UI/UX 디자이너",
    "콘텐츠 백엔드 개발자",
    "프롭테크 PO",
+   "핀테크 AI 에이전트 개발자",
    "헬스케어 UI/UX 디자이너",
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-12-25",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -421,8 +862,8 @@
   ],
   "first_seen": "2026-12-25",
   "last_seen": "2026-12-25",
-  "has_detail": false,
-  "career_min": null,
+  "has_detail": true,
+  "career_min": 7,
   "career_max": null,
   "career_any": false,
   "score": 70,
@@ -485,8 +926,8 @@
   ],
   "first_seen": "2026-12-25",
   "last_seen": "2026-12-25",
-  "has_detail": false,
-  "career_min": null,
+  "has_detail": true,
+  "career_min": 7,
   "career_max": null,
   "career_any": false,
   "score": 70,
@@ -1254,9 +1695,9 @@
   "title": "AI 솔루션 풀스택 개발자 채용 (FDE, Python/React)",
   "company": "스크랩",
   "location": "",
-  "career": "경력무관 15",
+  "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50591066?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50591066?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=9&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -1276,7 +1717,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -1293,7 +1734,7 @@
   "location": "",
   "career": "경력1년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585522?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=6&sc=630&traceId=f8f39a95bec420ee87109a29303e0aff",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50585522?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=4&sc=630&traceId=f04476fa1b913b60c7f981898408d333",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -1307,7 +1748,7 @@
    "콘텐츠 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -2589,12 +3030,12 @@
  {
   "id": "jobkorea:50587743",
   "source": "jobkorea",
-  "title": "[AI 스타트업] 시니어 풀스택 개발자 채용 (Next.js·TypeScript)",
+  "title": "[AI 스타트업] 풀스택 개발자 채용 (Next.js·TypeScript)",
   "company": "스크랩",
   "location": "",
-  "career": "경력5년↑ 23",
+  "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50587743?eventToken=TCfedYmATgyFSVEjUaq0lQQvobm6b_KuevEkjcMj6YyhVCvJObkK3O_dvjKeMA3MQajUKyUsXySvxCEEAyaDcUEpMTgrMPL9mT5-UHaXcw4SS3CTw-4fripR2tXsez1813NBa3rVEHVmxBBnBfSbL2MkyhHnBYjrSwqai_U2ttTxMN1RuoaemW2HaTj2etHlXwynynYM59v_FwDzz8hyN1GfEMNmZgiTTepl&Oem_Code=C1&logpath=1&stext=AI+%ED%94%8C%EB%9E%AB%ED%8F%BC&listno=1&pageNo=0&pageIndex=0",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50587743?eventToken=BASR-klhVFL_wfNNcWXArQbYWyrRI-D64RTewr3XIe8eg3Umc4rGWCl4wJiIiNTsdOCw2RLS2WWgaccdmJEapWGaiSfhnYRwMEKQhU1TrMDRpCHtBs9FIrf22p0ZyXaYMlyQixLtnDfKCplNJhA7h-_y3-zuB3tYXTUdyMU9s66e7COoGBomj7peVL_0vm7EiY6f4Qh2LCXNXHhcFTZfb9P5Z07ht2q0pN2ITg&Oem_Code=C1&logpath=1&stext=AI+%ED%94%8C%EB%9E%AB%ED%8F%BC&listno=2&pageNo=0&pageIndex=1",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -2616,7 +3057,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -2633,7 +3074,7 @@
   "location": "",
   "career": "경력2년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572786?Oem_Code=C1&logpath=1&stext=AI+PM&listno=18&sc=630&traceId=bf4c8a61918cc39655c319cf18dc4d2b",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572786?Oem_Code=C1&logpath=1&stext=AI+PM&listno=19&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -2664,7 +3105,7 @@
    "AI PM"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -2729,7 +3170,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50591090?Oem_Code=C1&logpath=1&stext=LLM+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=6&sc=630&traceId=c5fa4714684aa92b6c9a64a15a4fb5a1",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50591090?Oem_Code=C1&logpath=1&stext=LLM+PO&listno=14&sc=630&traceId=3eb32c6a9ff925a5ef64969cda849d9b",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -2768,7 +3209,7 @@
    "데이터 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -2783,9 +3224,9 @@
   "title": "[프리랜서/상주] 대기업 SI 프로젝트 엔터프라이즈 MUI 디자이너",
   "company": "스크랩",
   "location": "",
-  "career": "경력2년↑ 19",
+  "career": "경력2년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50589249?Oem_Code=C1&logpath=1&stext=B2B+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=19&sc=630&traceId=5e164eaa804c88e290c43491c57f527c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50589249?Oem_Code=C1&logpath=1&stext=B2B+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=19&sc=630&traceId=33f6a911d984d2852c90b791dc1369a0",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -2798,7 +3239,7 @@
    "B2B UI/UX 디자이너"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -2814,8 +3255,8 @@
   "company": "한화투자증권(주)",
   "location": "",
   "career": "경력 ",
-  "deadline": "D-10",
-  "url": "https://career.rememberapp.co.kr/job/posting/362809?curationLocation=job_posting_tab&source=step_up_position&postQuerySessionId=de008e93-193d-4146-8a0d-a50c9d8bc391&channel=step_up_position&jdViewSource=step_up_position",
+  "deadline": "D-9",
+  "url": "https://career.rememberapp.co.kr/job/posting/362809?curationLocation=job_posting_tab&source=step_up_position&postQuerySessionId=f4e20f8e-6491-4609-9f05-5b26cc7ea138&channel=step_up_position&jdViewSource=step_up_position",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -2830,6 +3271,7 @@
    "AI UI/UX 디자이너",
    "AI 풀스택 개발자",
    "B2B PM",
+   "B2B 백엔드 개발자",
    "GPU PO",
    "GPU 서비스 기획",
    "LLM PO",
@@ -2844,13 +3286,17 @@
    "에듀테크 UI/UX 디자이너",
    "에듀테크 백엔드 개발자",
    "에이전트 PM",
+   "커머스 UI/UX 디자이너",
    "프롭테크 UI/UX 디자이너",
+   "핀테크 PM",
    "핀테크 UI/UX 디자이너",
+   "핀테크 백엔드 개발자",
+   "핀테크 풀스택 개발자",
    "항공우주",
    "회계"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -2916,7 +3362,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362687?curationLocation=job_posting_tab&source=mid_salary_position&postQuerySessionId=1faae1b2-922f-433b-beb5-0516c9286615&channel=mid_salary_position&jdViewSource=mid_salary_position",
+  "url": "https://career.rememberapp.co.kr/job/posting/362687?curationLocation=job_posting_tab&source=mid_salary_position&postQuerySessionId=a58f0da3-2627-41da-a64f-70c6fc96cfaa&channel=mid_salary_position&jdViewSource=mid_salary_position",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -2933,16 +3379,21 @@
    "B2B PO",
    "B2B 백엔드 개발자",
    "GPU PM",
+   "LLM PO",
+   "LLM UI/UX 디자이너",
    "LLM 프론트엔드 개발자",
+   "MLOps PO",
    "금융 PM",
    "금융 풀스택 개발자",
+   "모빌리티 UI/UX 디자이너",
    "모빌리티 프로덕트 디자이너",
    "방산",
+   "콘텐츠 UI/UX 디자이너",
    "콘텐츠 백엔드 개발자",
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-12-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -3569,7 +4020,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584006?Oem_Code=C1&logpath=1&stext=LLM+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=10&sc=630&traceId=c5fa4714684aa92b6c9a64a15a4fb5a1",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50584006?Oem_Code=C1&logpath=1&stext=MLOps+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=1&sc=630&traceId=261dd8c1513dcd55496e38786c6557f9",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -3585,7 +4036,7 @@
    "데이터 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -3602,7 +4053,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545550?Oem_Code=C1&logpath=1&stext=MLOps+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=2&sc=630&traceId=65a9ab3e03f8d4ff844476ae5659db1f",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545550?Oem_Code=C1&logpath=1&stext=MLOps+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=2&sc=630&traceId=261dd8c1513dcd55496e38786c6557f9",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -3617,7 +4068,7 @@
    "MLOps UI/UX 디자이너"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -3758,7 +4209,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50580952?Oem_Code=C1&logpath=1&stext=%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=4&sc=630&traceId=aaa5735e1d3fa5ef3d599732f9fe820d",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50580952?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=1&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -3773,7 +4224,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -5084,7 +5535,7 @@
   "location": "",
   "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50582510?Oem_Code=C1&logpath=1&stext=%ED%94%84%EB%A1%AD%ED%85%8C%ED%81%AC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=3&sc=630&traceId=5711a0e8ff598d555aeb8d6fec3920d5",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50582510?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=3&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -5104,7 +5555,7 @@
    "프롭테크 백엔드 개발자"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -5151,7 +5602,7 @@
   "location": "",
   "career": "경력5년↑ ",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50576742?Oem_Code=C1&logpath=1&stext=AI+%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=18&sc=630&traceId=33bb9aa7d34e916edf8d609a41b699f6",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50576742?Oem_Code=C1&logpath=1&stext=AI+PM&listno=7&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -5183,7 +5634,7 @@
    "AI 프론트엔드 개발자"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -5215,7 +5666,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -5232,7 +5683,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362566?postQuerySessionId=0ae5c1c3-99f8-452d-b453-6f2f35a3fd72&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362566?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -5248,7 +5699,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -5461,7 +5912,7 @@
   "location": "",
   "career": "3년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362374?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362374?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -5491,7 +5942,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-23",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -5510,11 +5961,36 @@
   "deadline": "",
   "url": "https://www.linkedin.com/jobs/view/4504440236/",
   "room_hits": {
+   "r-ai-platform-pm": {
+    "domains": [
+     "AI/ML",
+     "LLM/에이전트"
+    ],
+    "score": 40,
+    "by_detail": true
+   },
    "r-43f75fe724": {
     "domains": [
      "데이터"
     ],
     "score": 70
+   },
+   "r-57b4bb4664": {
+    "domains": [
+     "AI/ML",
+     "LLM/에이전트",
+     "B2B/SaaS"
+    ],
+    "score": 45,
+    "by_detail": true
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "핀테크/금융",
+     "AI/ML"
+    ],
+    "score": 40,
+    "by_detail": true
    }
   },
   "queries": [
@@ -5523,8 +5999,8 @@
   ],
   "first_seen": "2026-12-23",
   "last_seen": "2026-12-23",
-  "has_detail": false,
-  "career_min": null,
+  "has_detail": true,
+  "career_min": 3,
   "career_max": null,
   "career_any": false,
   "score": 70,
@@ -7315,7 +7791,7 @@
   "location": "",
   "career": "경력7년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572133?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=3&sc=630&traceId=35fef86dab815b7c6fc501440577b15a",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50572133?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=3&sc=630&traceId=d505e4692ff4ccf7500e87e061923c13",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -7335,7 +7811,7 @@
    "데이터 백엔드 개발자"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -7352,7 +7828,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571596?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=11&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50571596?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=17&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -7371,7 +7847,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -7388,7 +7864,7 @@
   "location": "",
   "career": "경력 7~10년",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362050?postQuerySessionId=4300fae8-1836-442f-b05a-83240b92aeb8&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362050?postQuerySessionId=cf4cf081-1a34-46e8-b4f7-68be068efbf2&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -7426,7 +7902,7 @@
    "회계"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": 10,
@@ -7497,7 +7973,7 @@
   "location": "",
   "career": "3년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362235?postQuerySessionId=b15d2c11-28d2-450b-bf06-a14d747bd8f5&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362235?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -7526,7 +8002,7 @@
    "프롭테크 PO"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -7685,7 +8161,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -7717,7 +8193,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-22",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -7981,7 +8457,7 @@
   ],
   "first_seen": "2026-12-21",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 6,
   "career_max": null,
   "career_any": false,
@@ -8047,7 +8523,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559747?Oem_Code=C1&logpath=1&stext=%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=6&sc=630&traceId=11ed154376db89cebdf70f3c31327cb4",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50559747?Oem_Code=C1&logpath=1&stext=%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=6&sc=630&traceId=e0b984b9d8eab6eb40c1fe12c562e099",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -8067,7 +8543,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -8205,7 +8681,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362013?postQuerySessionId=e13e4b10-54b9-4da6-91eb-4583944dc11e&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362013?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -8230,7 +8706,7 @@
    "에이전트 서비스 기획"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -8247,7 +8723,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362012?postQuerySessionId=e13e4b10-54b9-4da6-91eb-4583944dc11e&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362012?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -8290,7 +8766,7 @@
    "에이전트 서비스 기획"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -9198,7 +9674,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50565175?Oem_Code=C1&logpath=1&stext=B2B+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=13&sc=630&traceId=5e164eaa804c88e290c43491c57f527c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50565175?Oem_Code=C1&logpath=1&stext=B2B+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=13&sc=630&traceId=33f6a911d984d2852c90b791dc1369a0",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -9226,7 +9702,7 @@
    "개발자 플랫폼 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -9243,7 +9719,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541569?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=18&sc=630&traceId=9d708b63f2b724f8f48cb9920b471c56",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541569?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=18&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -9268,7 +9744,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-23",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -9577,7 +10053,7 @@
   "location": "",
   "career": "경력 7~10년",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/362049?postQuerySessionId=4300fae8-1836-442f-b05a-83240b92aeb8&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/362049?postQuerySessionId=cf4cf081-1a34-46e8-b4f7-68be068efbf2&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -9618,7 +10094,7 @@
    "회계"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": 10,
@@ -9634,8 +10110,8 @@
   "company": "(주)뉴온",
   "location": "",
   "career": "5년 이상",
-  "deadline": "D-2",
-  "url": "https://career.rememberapp.co.kr/job/posting/362062?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-1",
+  "url": "https://career.rememberapp.co.kr/job/posting/362062?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -9656,7 +10132,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-21",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -9987,7 +10463,7 @@
   "location": "",
   "career": "경력5년↑ ",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50555916?Oem_Code=C1&logpath=1&stext=AI+PL&listno=14&sc=630&traceId=27ca8e0b5a983614dc46d688c42502db",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50555916?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=20&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -10016,7 +10492,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -10033,7 +10509,7 @@
   "location": "",
   "career": "경력2년↑ ",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50555780?Oem_Code=C1&logpath=1&stext=AI+%ED%94%8C%EB%9E%AB%ED%8F%BC&listno=3&sc=630&traceId=0007c95c5d719a493c08fae3d5a93c12",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50555780?Oem_Code=C1&logpath=1&stext=AI+%ED%94%8C%EB%9E%AB%ED%8F%BC&listno=6&sc=630&traceId=0c762289f187099982cb1c489159231e",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -10054,7 +10530,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -10071,7 +10547,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50566672?Oem_Code=C1&logpath=1&stext=%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=2&sc=630&traceId=aaa5735e1d3fa5ef3d599732f9fe820d",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50566672?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=2&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -10103,7 +10579,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -10120,7 +10596,7 @@
   "location": "",
   "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50568119?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=9&sc=630&traceId=3776d9fc9b859529ff79d7fe417b40c3",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50568119?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=11&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -10141,7 +10617,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -10158,7 +10634,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541139?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=17&sc=630&traceId=3776d9fc9b859529ff79d7fe417b40c3",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541139?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=20&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -10178,7 +10654,7 @@
    "AI 백엔드 개발자"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -10195,7 +10671,7 @@
   "location": "",
   "career": "경력10년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549066?Oem_Code=C1&logpath=1&stext=%EA%B8%88%EC%9C%B5+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=6&sc=630&traceId=82fd17bf2820e4d7af43904466add763",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549066?Oem_Code=C1&logpath=1&stext=MLOps+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=2&sc=630&traceId=5a865a98131fc45d7aaac5d3bee173d6",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -10218,7 +10694,7 @@
    "금융 백엔드 개발자"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 10,
   "career_max": null,
@@ -10235,7 +10711,7 @@
   "location": "",
   "career": "경력15년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549003?Oem_Code=C1&logpath=1&stext=MLOps+PM&listno=15&sc=630&traceId=c5ec7cb698e926dec8286af0fac0e4cb",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50549003?Oem_Code=C1&logpath=1&stext=MLOps+PM&listno=17&sc=630&traceId=982914bf93c6ed92cbf926865830fb7e",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -10263,7 +10739,7 @@
    "모빌리티 PM"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 15,
   "career_max": null,
@@ -10690,7 +11166,7 @@
   "location": "",
   "career": "경력 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50557301?Oem_Code=C1&logpath=1&stext=LLM+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=3&sc=630&traceId=e247c07e596cb3e63d0609d008cb64ba",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50557301?Oem_Code=C1&logpath=1&stext=LLM+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=3&sc=630&traceId=5250ea8c2eace06a4c5bd0e68bb9d719",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -10725,7 +11201,7 @@
    "에이전트 서비스 기획"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -10802,7 +11278,7 @@
   "location": "",
   "career": "경력10년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50553184?Oem_Code=C1&logpath=1&stext=%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC&listno=16&sc=630&traceId=e672061e61ca16b65276643d4508a8aa",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50553184?Oem_Code=C1&logpath=1&stext=%ED%95%AD%EA%B3%B5%EC%9A%B0%EC%A3%BC&listno=17&sc=630&traceId=7746882fbded5c9e8309051e811e29b9",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -10815,7 +11291,7 @@
    "항공우주"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 10,
   "career_max": null,
@@ -10832,7 +11308,7 @@
   "location": "",
   "career": "경력 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558256?Oem_Code=C1&logpath=1&stext=%EA%B8%88%EC%9C%B5+PM&listno=12&sc=630&traceId=b5cbb5906ecac62b31660e4ac1d04e42",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558256?Oem_Code=C1&logpath=1&stext=AI+PO&listno=17&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -10870,7 +11346,7 @@
    "핀테크 PM"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -10917,7 +11393,7 @@
   "location": "",
   "career": "경력 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558098?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=14&sc=630&traceId=35fef86dab815b7c6fc501440577b15a",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50558098?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=13&sc=630&traceId=d505e4692ff4ccf7500e87e061923c13",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -10938,7 +11414,7 @@
    "데이터 백엔드 개발자"
   ],
   "first_seen": "2026-12-20",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -15068,7 +15544,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 10,
   "career_max": null,
   "career_any": false,
@@ -15086,11 +15562,36 @@
   "deadline": "~ 01/17(일)",
   "url": "https://www.saramin.co.kr/zf_user/jobs/relay/view?rec_idx=55877130",
   "room_hits": {
+   "r-ai-platform-pm": {
+    "domains": [
+     "AI/ML",
+     "LLM/에이전트"
+    ],
+    "score": 40,
+    "by_detail": true
+   },
    "r-43f75fe724": {
     "domains": [
      "헬스케어"
     ],
     "score": 70
+   },
+   "r-57b4bb4664": {
+    "domains": [
+     "AI/ML",
+     "LLM/에이전트",
+     "B2B/SaaS"
+    ],
+    "score": 45,
+    "by_detail": true
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "핀테크/금융",
+     "AI/ML"
+    ],
+    "score": 40,
+    "by_detail": true
    }
   },
   "queries": [
@@ -15103,7 +15604,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-24",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 5,
   "career_max": null,
   "career_any": false,
@@ -15126,6 +15627,23 @@
      "커머스"
     ],
     "score": 70
+   },
+   "r-57b4bb4664": {
+    "domains": [
+     "AI/ML",
+     "B2B/SaaS",
+     "모빌리티/물류"
+    ],
+    "score": 45,
+    "by_detail": true
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "핀테크/금융",
+     "AI/ML"
+    ],
+    "score": 40,
+    "by_detail": true
    }
   },
   "queries": [
@@ -15139,7 +15657,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-24",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 5,
   "career_max": null,
   "career_any": false,
@@ -15267,7 +15785,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": null,
   "career_max": null,
   "career_any": true,
@@ -15298,7 +15816,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 5,
   "career_max": null,
   "career_any": false,
@@ -15334,7 +15852,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 10,
   "career_max": null,
   "career_any": false,
@@ -15364,7 +15882,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 3,
   "career_max": 10,
   "career_any": false,
@@ -15395,7 +15913,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-23",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 8,
   "career_max": 14,
   "career_any": false,
@@ -15424,6 +15942,13 @@
      "B2B/SaaS"
     ],
     "score": 70
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "핀테크/금융"
+    ],
+    "score": 35,
+    "by_detail": true
    }
   },
   "queries": [
@@ -15431,7 +15956,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-21",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 3,
   "career_max": null,
   "career_any": false,
@@ -15460,6 +15985,14 @@
      "B2B/SaaS"
     ],
     "score": 70
+   },
+   "r-6bbbe13406": {
+    "domains": [
+     "핀테크/금융",
+     "AI/ML"
+    ],
+    "score": 40,
+    "by_detail": true
    }
   },
   "queries": [
@@ -15469,7 +16002,7 @@
   ],
   "first_seen": "2026-12-19",
   "last_seen": "2026-12-23",
-  "has_detail": false,
+  "has_detail": true,
   "career_min": 3,
   "career_max": null,
   "career_any": false,
@@ -17871,12 +18404,12 @@
  {
   "id": "remember:361791",
   "source": "remember",
-  "title": "PT 플랫폼 PO",
+  "title": "O2O 플랫폼 기획자",
   "company": "(주)서플라이스",
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/361791?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/361791?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -17903,7 +18436,7 @@
    "핀테크 풀스택 개발자"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -17992,7 +18525,7 @@
   "location": "",
   "career": "신입",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/361666?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/361666?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -18011,7 +18544,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 0,
   "career_max": 1,
@@ -18028,7 +18561,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/361638?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/361638?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -18042,7 +18575,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-12-18",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -18416,7 +18949,7 @@
   "location": "",
   "career": "경력4년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546046?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=1&sc=630&traceId=35fef86dab815b7c6fc501440577b15a",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50546046?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=1&sc=630&traceId=d505e4692ff4ccf7500e87e061923c13",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -18430,7 +18963,7 @@
    "데이터 백엔드 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 4,
   "career_max": null,
@@ -18447,7 +18980,7 @@
   "location": "",
   "career": "경력 3년 이상",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457776?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=7&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457776?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -18467,7 +19000,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -18521,7 +19054,7 @@
   "location": "",
   "career": "경력 2년 이상",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541915?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=14&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50541915?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=14&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -18541,7 +19074,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -19543,7 +20076,7 @@
   "location": "",
   "career": "신입",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510567?Oem_Code=C1&logpath=1&stext=%EA%B2%8C%EC%9E%84+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=17&sc=630&traceId=62896fc359e2ae029819fd3d1559077d",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510567?Oem_Code=C1&logpath=1&stext=%EA%B2%8C%EC%9E%84+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=16&sc=630&traceId=addba30d7f928cdbb4f46e5277c6a747",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -19556,7 +20089,7 @@
    "게임 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 0,
   "career_max": 1,
@@ -19573,7 +20106,7 @@
   "location": "",
   "career": "경력3년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50361325?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=1&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50361325?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=1&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -19592,7 +20125,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -19609,7 +20142,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513427?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=2&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50513427?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=2&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -19628,7 +20161,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -19645,7 +20178,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532491?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50532491?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -19664,7 +20197,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -19681,7 +20214,7 @@
   "location": "",
   "career": "경력8년↑ ",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402999?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=17&sc=630&traceId=4b779df6a3a96078fabecf3f7c101b9c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50402999?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=18&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -19700,7 +20233,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -19825,7 +20358,7 @@
   "location": "",
   "career": "경력 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481230?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+PM&listno=18&sc=630&traceId=fd7d7ab39abf93decac9ebab45c1c32e",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481230?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+PM&listno=18&sc=630&traceId=6a9d2b4840d7bea3d8650f6a0760f102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -19853,7 +20386,7 @@
    "핀테크 PM"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -19866,11 +20399,11 @@
   "id": "jobkorea:50537116",
   "source": "jobkorea",
   "title": "서비스 기획·운영 담당 경력 모집(AI활용 필수)",
-  "company": "스크랩",
+  "company": "㈜메디랩스",
   "location": "",
   "career": "경력 ",
-  "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50537116?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=17&sc=630&traceId=4bb3ae515ee929120f4d3d1aa10a70a5",
+  "deadline": "~01/31",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50537116?Oem_Code=C1&logpath=1&sc=559",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -19892,16 +20425,17 @@
    }
   },
   "queries": [
-   "AI 서비스 기획"
+   "AI 서비스 기획",
+   "프롭테크 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-17",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
   "career_any": false,
   "score": 70,
-  "company_key": "스크랩",
+  "company_key": "메디랩스",
   "stale": false
  },
  {
@@ -20254,8 +20788,8 @@
   "company": "라이나생명보험(주)",
   "location": "",
   "career": "3년 이상",
-  "deadline": "D-4",
-  "url": "https://career.rememberapp.co.kr/job/posting/361567?postQuerySessionId=449328f8-5a6f-4139-bf40-86b673df292d&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-3",
+  "url": "https://career.rememberapp.co.kr/job/posting/361567?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -20279,7 +20813,7 @@
    "핀테크 풀스택 개발자"
   ],
   "first_seen": "2026-12-17",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -20996,7 +21530,7 @@
   "location": "",
   "career": "경력 ",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539315?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=3776d9fc9b859529ff79d7fe417b40c3",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50539315?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -21018,7 +21552,7 @@
    "LLM 백엔드 개발자"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -21733,7 +22267,7 @@
   "location": "",
   "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545128?Oem_Code=C1&logpath=1&stext=%EC%97%90%EB%93%80%ED%85%8C%ED%81%AC+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=3&sc=630&traceId=241352cc091f5e17b35a58ea30a545b7",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50545128?Oem_Code=C1&logpath=1&stext=%EC%97%90%EB%93%80%ED%85%8C%ED%81%AC+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=4&sc=630&traceId=81807f956acd6420ecb723c602c98206",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -21760,7 +22294,7 @@
    "에듀테크 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -21918,7 +22452,7 @@
   "location": "",
   "career": "5년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/361261?postQuerySessionId=e44c5599-4aab-4ea7-b5eb-1e2302a0beb5&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/361261?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -21945,7 +22479,7 @@
    "AI 풀스택 개발자"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 5,
   "career_max": null,
@@ -22870,7 +23404,7 @@
   "location": "",
   "career": "경력1년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50533810?Oem_Code=C1&logpath=1&stext=LLM+%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=18&sc=630&traceId=803ee0a6f240406a87f3893161f8100b",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50533810?Oem_Code=C1&logpath=1&stext=AI+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=7&sc=630&traceId=fe882061d63dc0be552716e067094b7d",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -22890,7 +23424,7 @@
    "LLM 프론트엔드 개발자"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -23328,8 +23862,8 @@
   "company": "(주)같다",
   "location": "",
   "career": "경력 5년 이상",
-  "deadline": "D-6",
-  "url": "https://career.rememberapp.co.kr/job/posting/360668?postQuerySessionId=0ae5c1c3-99f8-452d-b453-6f2f35a3fd72&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/360668?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -23345,7 +23879,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -25114,7 +25648,7 @@
   "location": "",
   "career": "경력10년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538770?Oem_Code=C1&logpath=1&stext=AI+PM&listno=13&sc=630&traceId=bf4c8a61918cc39655c319cf18dc4d2b",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50538770?Oem_Code=C1&logpath=1&stext=AI+PM&listno=14&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -25145,7 +25679,7 @@
    "AI PM"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 10,
   "career_max": null,
@@ -25222,7 +25756,7 @@
   "location": "",
   "career": "경력4년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510699?Oem_Code=C1&logpath=1&stext=MLOps+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=16&sc=630&traceId=6fe47e2f6f95a4a5fd074c2684754642",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50510699?Oem_Code=C1&logpath=1&stext=MLOps+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=14&sc=630&traceId=5a865a98131fc45d7aaac5d3bee173d6",
   "room_hits": {
    "r-6bbbe13406": {
     "domains": [
@@ -25235,7 +25769,7 @@
    "MLOps 백엔드 개발자"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 4,
   "career_max": null,
@@ -25431,7 +25965,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/361422?curationLocation=job_posting_tab&source=high_salary_position&postQuerySessionId=0082dfd4-5ece-4a20-819f-279d0b699df9&channel=high_salary_position&jdViewSource=high_salary_position",
+  "url": "https://career.rememberapp.co.kr/job/posting/361422?curationLocation=job_posting_tab&source=high_salary_position&postQuerySessionId=8247cea1-45af-4036-852c-5ccedf56bd4e&channel=high_salary_position&jdViewSource=high_salary_position",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -25470,6 +26004,7 @@
    "LLM 백엔드 개발자",
    "LLM 서비스 기획",
    "LLM 프론트엔드 개발자",
+   "MLOps PM",
    "MLOps PO",
    "MLOps 백엔드 개발자",
    "MLOps 서비스 기획",
@@ -25498,6 +26033,7 @@
    "콘텐츠 UI/UX 디자이너",
    "콘텐츠 백엔드 개발자",
    "프롭테크 PM",
+   "프롭테크 UI/UX 디자이너",
    "프롭테크 백엔드 개발자",
    "핀테크 AI 에이전트 개발자",
    "핀테크 PM",
@@ -25509,7 +26045,7 @@
    "회계"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -25903,7 +26439,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/341012?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/341012?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-6bbbe13406": {
     "domains": [
@@ -25928,7 +26464,7 @@
    "핀테크 AI 에이전트 개발자"
   ],
   "first_seen": "2026-12-16",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -26102,7 +26638,7 @@
   "location": "",
   "career": "경력 ",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50530364?Oem_Code=C1&logpath=1&stext=%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+PM&listno=1&sc=630&traceId=e6306df03d6210f30e36f02afb97ef7a",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50530364?Oem_Code=C1&logpath=1&stext=AI+PM&listno=1&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -26145,7 +26681,7 @@
    "에이전트 PO"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -26553,7 +27089,7 @@
   "location": "",
   "career": "1년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360919?postQuerySessionId=8a3abcc8-52f4-4805-a337-29058e87ca91&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360919?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -26584,7 +27120,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -27749,7 +28285,7 @@
   "location": "",
   "career": "경력10년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50524076?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=6edd4bb2c93e1db6e96e62561891fbd4",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50524076?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=9&sc=630&traceId=9beb4c5684e770283462f4d4f6e41f94",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -27762,7 +28298,7 @@
    "모빌리티 백엔드 개발자"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 10,
   "career_max": null,
@@ -27827,7 +28363,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360963?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360963?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -27856,7 +28392,7 @@
    "항공우주"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -27919,7 +28455,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360948?postQuerySessionId=8a3abcc8-52f4-4805-a337-29058e87ca91&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360948?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -27951,7 +28487,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": 3,
@@ -29021,7 +29557,7 @@
   "location": "",
   "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490910?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=14&sc=630&traceId=7666e7aeb3074bb4eec878c6ae4dd774",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50490910?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=13&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -29046,7 +29582,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -29063,7 +29599,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525270?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=16&sc=630&traceId=7666e7aeb3074bb4eec878c6ae4dd774",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50525270?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=16&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -29088,7 +29624,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-12-13",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -29332,7 +29868,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50524413?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PO&listno=1&sc=630&traceId=4ad3b04157621c5cc57ca45c9820a5cd",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50524413?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PM&listno=1&sc=630&traceId=e14479b20d9dfd85303f9367b4c4a3cd",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -29370,7 +29906,7 @@
    "모빌리티 PO"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -29435,8 +29971,8 @@
   "company": "(주)에쓰씨케이",
   "location": "",
   "career": "",
-  "deadline": "D-9",
-  "url": "https://career.rememberapp.co.kr/job/posting/360753?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-8",
+  "url": "https://career.rememberapp.co.kr/job/posting/360753?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -29451,7 +29987,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -30144,7 +30680,7 @@
   "location": "",
   "career": "경력3년↑ ",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50528401?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=7&sc=630&traceId=1e892bb1b373f1316a7e92a702945b32",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50528401?Oem_Code=C1&logpath=1&stext=LLM+PO&listno=8&sc=630&traceId=3eb32c6a9ff925a5ef64969cda849d9b",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -30166,7 +30702,7 @@
    "핀테크 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -30183,7 +30719,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526043?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PO&listno=12&sc=630&traceId=4ad3b04157621c5cc57ca45c9820a5cd",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526043?Oem_Code=C1&logpath=1&stext=AI+PO&listno=8&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -30209,7 +30745,7 @@
    "모빌리티 PO"
   ],
   "first_seen": "2026-12-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -30467,7 +31003,7 @@
   "career_any": false,
   "score": 80,
   "company_key": "제이앤피에이치알컨설팅",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55820275",
@@ -30886,7 +31422,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360655?postQuerySessionId=0ae5c1c3-99f8-452d-b453-6f2f35a3fd72&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360655?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -30903,7 +31439,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -30920,7 +31456,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360599?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360599?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -30941,7 +31477,7 @@
    "데이터 백엔드 개발자"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -31707,7 +32243,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "링크앤스카우트",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55821034",
@@ -31794,7 +32330,7 @@
   "career_any": true,
   "score": 70,
   "company_key": "그로우플랜",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55819632",
@@ -31824,7 +32360,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "에이치알포유",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55819553",
@@ -31854,7 +32390,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "케이지에듀원",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55814839",
@@ -32092,7 +32628,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526350?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PO&listno=11&sc=630&traceId=4ad3b04157621c5cc57ca45c9820a5cd",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50526350?Oem_Code=C1&logpath=1&stext=MLOps+PM&listno=14&sc=630&traceId=982914bf93c6ed92cbf926865830fb7e",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -32122,7 +32658,7 @@
    "프롭테크 PO"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -32252,7 +32788,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360739?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360739?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -32294,7 +32830,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -32311,7 +32847,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360738?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360738?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -32353,7 +32889,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-12-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -33309,7 +33845,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501184?Oem_Code=C1&logpath=1&stext=%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=6&sc=630&traceId=aaa5735e1d3fa5ef3d599732f9fe820d",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50501184?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=11&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -33332,7 +33868,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -33415,7 +33951,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360387?curationLocation=job_posting_tab&source=high_salary_position&postQuerySessionId=0082dfd4-5ece-4a20-819f-279d0b699df9&channel=high_salary_position&jdViewSource=high_salary_position",
+  "url": "https://career.rememberapp.co.kr/job/posting/360387?curationLocation=job_posting_tab&source=high_salary_position&postQuerySessionId=8247cea1-45af-4036-852c-5ccedf56bd4e&channel=high_salary_position&jdViewSource=high_salary_position",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -33512,7 +34048,7 @@
    "회계"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -34694,7 +35230,7 @@
   "location": "",
   "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511863?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+AI+%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=1e892bb1b373f1316a7e92a702945b32",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50511863?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=16&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -34713,7 +35249,7 @@
    "핀테크 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -34845,7 +35381,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50514382?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=13&sc=630&traceId=71b24f8e3f3d31023b6b745e0913e5b6",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50514382?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=12&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -34858,7 +35394,7 @@
    "커머스 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -34875,7 +35411,7 @@
   "location": "",
   "career": "경력2년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50502596?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=14&sc=630&traceId=3776d9fc9b859529ff79d7fe417b40c3",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50502596?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=16&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -34894,7 +35430,7 @@
    "AI 백엔드 개발자"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -34911,7 +35447,7 @@
   "location": "",
   "career": "경력7년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512076?Oem_Code=C1&logpath=1&stext=AI+PM&listno=8&sc=630&traceId=bf4c8a61918cc39655c319cf18dc4d2b",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50512076?Oem_Code=C1&logpath=1&stext=AI+PM&listno=9&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -34942,7 +35478,7 @@
    "AI PM"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -34959,7 +35495,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360231?postQuerySessionId=8a3abcc8-52f4-4805-a337-29058e87ca91&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360231?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -34984,7 +35520,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -35188,7 +35724,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360147?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360147?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -35216,7 +35752,7 @@
    "핀테크 AI 에이전트 개발자"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -35430,8 +35966,8 @@
   "company": "(주)타디스테크놀로지",
   "location": "",
   "career": "",
-  "deadline": "D-6",
-  "url": "https://career.rememberapp.co.kr/job/posting/359644?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-4",
+  "url": "https://career.rememberapp.co.kr/job/posting/359644?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -35444,7 +35980,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -35461,7 +35997,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/346878?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/346878?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -35492,7 +36028,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -35741,7 +36277,7 @@
   "location": "",
   "career": "신입",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496975?Oem_Code=C1&logpath=1&stext=AI+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=5&sc=630&traceId=1c5a93d2094053627129e992e526def5",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50496975?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=5&sc=630&traceId=f04476fa1b913b60c7f981898408d333",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -35758,7 +36294,7 @@
    "콘텐츠 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 0,
   "career_max": 1,
@@ -36670,7 +37206,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "스마트소셜",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55785071",
@@ -36934,7 +37470,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "글로벌스카우트",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55793831",
@@ -37594,7 +38130,7 @@
   "location": "",
   "career": "경력10년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50505148?Oem_Code=C1&logpath=1&stext=B2B+PO&listno=10&sc=630&traceId=9a1261ee63fbfbc6ef7615850971110e",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50505148?Oem_Code=C1&logpath=1&stext=AI+PO&listno=7&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -37621,7 +38157,7 @@
    "LLM PO"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 10,
   "career_max": null,
@@ -37756,7 +38292,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/360009?postQuerySessionId=8a3abcc8-52f4-4805-a337-29058e87ca91&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/360009?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -37780,7 +38316,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-09",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 4,
   "career_max": null,
@@ -38639,7 +39175,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472436?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+PM&listno=1&sc=630&traceId=fd7d7ab39abf93decac9ebab45c1c32e",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472436?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+PM&listno=1&sc=630&traceId=6a9d2b4840d7bea3d8650f6a0760f102",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -38673,7 +39209,7 @@
    "핀테크 백엔드 개발자"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -38735,7 +39271,7 @@
   "location": "",
   "career": "5년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/359601?postQuerySessionId=0ae5c1c3-99f8-452d-b453-6f2f35a3fd72&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/359601?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -38753,7 +39289,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-08",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -40976,7 +41512,7 @@
   "location": "",
   "career": "경력2년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50491841?Oem_Code=C1&logpath=1&stext=B2B+PO&listno=3&sc=630&traceId=9a1261ee63fbfbc6ef7615850971110e",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50491841?Oem_Code=C1&logpath=1&stext=B2B+PM&listno=4&sc=630&traceId=23cfa3506c3e013c08fc6fce106de370",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -40990,7 +41526,7 @@
    "B2B PO"
   ],
   "first_seen": "2026-12-07",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -41323,7 +41859,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486128?Oem_Code=C1&logpath=1&stext=%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=3&sc=630&traceId=11ed154376db89cebdf70f3c31327cb4",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50486128?Oem_Code=C1&logpath=1&stext=%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=e0b984b9d8eab6eb40c1fe12c562e099",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -41337,7 +41873,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -41653,7 +42189,7 @@
   "location": "",
   "career": "경력3년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477404?Oem_Code=C1&logpath=1&stext=AI+PM&listno=15&sc=630&traceId=bf4c8a61918cc39655c319cf18dc4d2b",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477404?Oem_Code=C1&logpath=1&stext=AI+PM&listno=16&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -41684,7 +42220,7 @@
    "AI PM"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -41701,7 +42237,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482664?Oem_Code=C1&logpath=1&stext=B2B+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=1&sc=630&traceId=5e164eaa804c88e290c43491c57f527c",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50482664?Oem_Code=C1&logpath=1&stext=B2B+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=1&sc=630&traceId=33f6a911d984d2852c90b791dc1369a0",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -41714,7 +42250,7 @@
    "B2B UI/UX 디자이너"
   ],
   "first_seen": "2026-12-06",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -41933,7 +42469,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "맨토스파워",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55762835",
@@ -42093,7 +42629,7 @@
   "career_any": true,
   "score": 70,
   "company_key": "넷코아테크",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55760528",
@@ -43277,7 +43813,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50475886?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=4&sc=630&traceId=71b24f8e3f3d31023b6b745e0913e5b6",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50475886?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=4&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -43291,7 +43827,7 @@
    "커머스 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -43343,7 +43879,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/359150?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/359150?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -43358,7 +43894,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 10,
   "career_max": null,
@@ -44668,7 +45204,7 @@
   "location": "",
   "career": "경력6년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468433?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=2&sc=630&traceId=f8f39a95bec420ee87109a29303e0aff",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50468433?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=2&sc=630&traceId=f04476fa1b913b60c7f981898408d333",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -44681,7 +45217,7 @@
    "콘텐츠 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 6,
   "career_max": null,
@@ -44814,7 +45350,7 @@
   "location": "",
   "career": "경력무관 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472311?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PM&listno=15&sc=630&traceId=ba6a5755c52abe0cb52feb0355a43c31",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472311?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PM&listno=16&sc=630&traceId=e14479b20d9dfd85303f9367b4c4a3cd",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -44827,7 +45363,7 @@
    "모빌리티 PM"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -44844,7 +45380,7 @@
   "location": "",
   "career": "경력 ",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481805?Oem_Code=C1&logpath=1&stext=AI+PO&listno=9&sc=630&traceId=295f8fc4bf30d3d2766a4be69188972f",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50481805?Oem_Code=C1&logpath=1&stext=AI+PO&listno=10&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -44876,7 +45412,7 @@
    "에이전트 PO"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -46436,7 +46972,7 @@
   "location": "",
   "career": "경력2년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477318?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=3776d9fc9b859529ff79d7fe417b40c3",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50477318?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=10&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -46455,7 +46991,7 @@
    "AI 백엔드 개발자"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -46630,8 +47166,8 @@
   "company": "(주)에쓰씨케이",
   "location": "",
   "career": "",
-  "deadline": "D-9",
-  "url": "https://career.rememberapp.co.kr/job/posting/359291?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-8",
+  "url": "https://career.rememberapp.co.kr/job/posting/359291?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -46671,7 +47207,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -46722,7 +47258,7 @@
   "location": "",
   "career": "8년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/359129?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/359129?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -46736,7 +47272,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-04",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -47148,7 +47684,7 @@
   "location": "",
   "career": "경력2년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472484?Oem_Code=C1&logpath=1&stext=AI+%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=9&sc=630&traceId=33bb9aa7d34e916edf8d609a41b699f6",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50472484?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=17&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -47172,7 +47708,7 @@
    "LLM 프론트엔드 개발자"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -47724,7 +48260,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467532?Oem_Code=C1&logpath=1&stext=%ED%97%AC%EC%8A%A4%EC%BC%80%EC%96%B4+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=5&sc=630&traceId=57e7dbff918d9b3c153dea9826ce1eeb",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467532?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=18&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -47745,7 +48281,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -47826,7 +48362,7 @@
   "location": "",
   "career": "경력5년↑ 12",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50475105?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=1&sc=630&traceId=50da075a5e4e11a99ace036082682e15",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50475105?Oem_Code=C1&logpath=1&stext=B2B+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=7&sc=630&traceId=2a9cd53c7ac8b09fca0a8eb961e40a63",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -47849,7 +48385,7 @@
    "커머스 백엔드 개발자"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -47866,7 +48402,7 @@
   "location": "",
   "career": "경력7년↑ 12",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467083?Oem_Code=C1&logpath=1&stext=AI+PL&listno=13&sc=630&traceId=27ca8e0b5a983614dc46d688c42502db",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50467083?Oem_Code=C1&logpath=1&stext=AI+PO&listno=13&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -47894,7 +48430,7 @@
    "AI PO"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -49894,7 +50430,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -49972,8 +50508,8 @@
   "company": "(주)이노션",
   "location": "",
   "career": "5년 이상",
-  "deadline": "D-10",
-  "url": "https://career.rememberapp.co.kr/job/posting/358445?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-8",
+  "url": "https://career.rememberapp.co.kr/job/posting/358445?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -49992,7 +50528,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -50008,8 +50544,8 @@
   "company": "(주)이노션",
   "location": "",
   "career": "",
-  "deadline": "D-10",
-  "url": "https://career.rememberapp.co.kr/job/posting/358443?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-8",
+  "url": "https://career.rememberapp.co.kr/job/posting/358443?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -50028,7 +50564,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-03",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -50340,7 +50876,7 @@
   "location": "",
   "career": "경력5년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455153?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PO&listno=2&sc=630&traceId=4ad3b04157621c5cc57ca45c9820a5cd",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50455153?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PM&listno=5&sc=630&traceId=e14479b20d9dfd85303f9367b4c4a3cd",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -50378,7 +50914,7 @@
    "모빌리티 PO"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -53267,7 +53803,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "hr컨설팅",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55720623",
@@ -54294,7 +54830,7 @@
   "location": "",
   "career": "경력5년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457429?Oem_Code=C1&logpath=1&stext=B2B+PO&listno=1&sc=630&traceId=9a1261ee63fbfbc6ef7615850971110e",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50457429?Oem_Code=C1&logpath=1&stext=B2B+PM&listno=15&sc=630&traceId=23cfa3506c3e013c08fc6fce106de370",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -54315,7 +54851,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 5,
   "career_max": null,
@@ -54451,7 +54987,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/358268?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/358268?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -54475,7 +55011,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -54608,7 +55144,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "델타엑스",
-  "stale": false
+  "stale": true
  },
  {
   "id": "remember:347011",
@@ -54705,7 +55241,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/358231?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/358231?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -54718,7 +55254,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -54758,7 +55294,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "같다",
-  "stale": false
+  "stale": true
  },
  {
   "id": "remember:358159",
@@ -54767,8 +55303,8 @@
   "company": "(주)리더스시스템즈",
   "location": "",
   "career": "신입",
-  "deadline": "D-6",
-  "url": "https://career.rememberapp.co.kr/job/posting/358159?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/358159?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -54796,7 +55332,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 0,
   "career_max": 1,
@@ -54853,8 +55389,8 @@
   "company": "(주)신지모루",
   "location": "",
   "career": "3년 이상",
-  "deadline": "D-9",
-  "url": "https://career.rememberapp.co.kr/job/posting/358142?postQuerySessionId=7c663ffc-e6b5-4576-ac4f-999e158b8522&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/358142?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -54868,7 +55404,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-12-01",
-  "last_seen": "2026-12-22",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 3,
   "career_max": null,
@@ -58395,7 +58931,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/357492?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/357492?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -58419,7 +58955,7 @@
    "핀테크 백엔드 개발자"
   ],
   "first_seen": "2026-11-30",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -58565,7 +59101,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/348824?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/348824?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -58579,7 +59115,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": 5,
@@ -59094,7 +59630,7 @@
   "location": "",
   "career": "3년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/356606?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/356606?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -59107,7 +59643,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -59154,7 +59690,7 @@
   "location": "",
   "career": "5년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/352468?curationLocation=job_posting_tab&source=leader_position&postQuerySessionId=adf9dca5-08d1-4a49-9ee3-0bd1da4f9ddf&channel=leader_position&jdViewSource=leader_position",
+  "url": "https://career.rememberapp.co.kr/job/posting/352468?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -59165,9 +59701,13 @@
   },
   "queries": [
    "AI PL",
+   "AI 서비스 기획",
+   "AI 풀스택 개발자",
    "AI 플랫폼",
+   "B2B PM",
    "B2B UI/UX 디자이너",
    "GPU 서비스 기획",
+   "LLM PM",
    "LLM UI/UX 디자이너",
    "LLM 백엔드 개발자",
    "LLM 프론트엔드 개발자",
@@ -59176,25 +59716,28 @@
    "MLOps UI/UX 디자이너",
    "MLOps 백엔드 개발자",
    "개발자 플랫폼 UI/UX 디자이너",
+   "게임 UI/UX 디자이너",
    "금융 PM",
    "금융 백엔드 개발자",
    "데이터 UI/UX 디자이너",
    "데이터 백엔드 개발자",
    "모빌리티 PM",
    "모빌리티 백엔드 개발자",
+   "방산",
    "수처리",
    "에듀테크 UI/UX 디자이너",
    "에이전트 PO",
    "에이전트 서비스 기획",
    "커머스 프로덕트 디자이너",
    "프롭테크 PO",
+   "핀테크 AI 에이전트 개발자",
    "핀테크 PM",
    "핀테크 백엔드 개발자",
    "항공우주",
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -59211,7 +59754,7 @@
   "location": "",
   "career": "6년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/314030?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/314030?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -59230,7 +59773,7 @@
    "AI 백엔드 개발자"
   ],
   "first_seen": "2026-11-29",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 6,
   "career_max": null,
@@ -59634,7 +60177,7 @@
   "location": "",
   "career": "경력5년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443018?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=8550b585cd6235b97a1b4e9f04e2e8a0",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443018?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=3&sc=630&traceId=06a0e12c1831a70babd95e080ebfa0b1",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -59655,7 +60198,7 @@
    "핀테크 백엔드 개발자"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -60992,7 +61535,7 @@
   "location": "",
   "career": "경력 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438504?Oem_Code=C1&logpath=1&stext=AI+PL&listno=7&sc=630&traceId=27ca8e0b5a983614dc46d688c42502db",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50438504?Oem_Code=C1&logpath=1&stext=AI+PM&listno=11&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -61025,7 +61568,7 @@
    "LLM PM"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -61097,7 +61640,7 @@
   "location": "",
   "career": "경력 5년이상",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436687?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=7&sc=630&traceId=f8f39a95bec420ee87109a29303e0aff",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50436687?Oem_Code=C1&logpath=1&stext=%EC%BD%98%ED%85%90%EC%B8%A0+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=9&sc=630&traceId=f04476fa1b913b60c7f981898408d333",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -61110,7 +61653,7 @@
    "콘텐츠 UI/UX 디자이너"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -61127,7 +61670,7 @@
   "location": "",
   "career": "경력무관 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443458?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=7&sc=630&traceId=7666e7aeb3074bb4eec878c6ae4dd774",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50443458?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=6&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -61146,7 +61689,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -61163,7 +61706,7 @@
   "location": "",
   "career": "경력무관 11",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445817?Oem_Code=C1&logpath=1&stext=%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=1&sc=630&traceId=11ed154376db89cebdf70f3c31327cb4",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50445817?Oem_Code=C1&logpath=1&stext=%EA%B0%9C%EB%B0%9C%EC%9E%90+%ED%94%8C%EB%9E%AB%ED%8F%BC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=2&sc=630&traceId=e0b984b9d8eab6eb40c1fe12c562e099",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -61176,7 +61719,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-11-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -61780,7 +62323,7 @@
   "career_any": false,
   "score": 80,
   "company_key": "제이케이서치",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55667076",
@@ -62166,7 +62709,7 @@
   "location": "",
   "career": "경력무관 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50439960?Oem_Code=C1&logpath=1&stext=%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+PM&listno=11&sc=630&traceId=e6306df03d6210f30e36f02afb97ef7a",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50439960?Oem_Code=C1&logpath=1&stext=%EC%97%90%EB%93%80%ED%85%8C%ED%81%AC+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=10&sc=630&traceId=81807f956acd6420ecb723c602c98206",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -62204,7 +62747,7 @@
    "에이전트 서비스 기획"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -62261,7 +62804,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/357183?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/357183?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -62286,7 +62829,7 @@
    "핀테크 AI 에이전트 개발자"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -63880,7 +64423,7 @@
   "location": "",
   "career": "6년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/357263?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/357263?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -63916,7 +64459,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 6,
   "career_max": null,
@@ -63978,7 +64521,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-11-27",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": 3,
@@ -65260,7 +65803,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "에임즈인터내셔널코리아",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55672034",
@@ -66606,7 +67149,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424386?Oem_Code=C1&logpath=1&stext=LLM+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=18&sc=630&traceId=eb1d5d137ef934011609c99cda224d8e",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50424386?Oem_Code=C1&logpath=1&stext=LLM+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=19&sc=630&traceId=1be83ebf04ae843ab0a181ad7568f827",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -66625,7 +67168,7 @@
    "LLM 백엔드 개발자"
   ],
   "first_seen": "2026-11-26",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -66991,7 +67534,7 @@
   "location": "",
   "career": "경력 7년 이상",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416400?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=18&sc=630&traceId=3776d9fc9b859529ff79d7fe417b40c3",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416400?Oem_Code=C1&logpath=1&stext=%EB%8D%B0%EC%9D%B4%ED%84%B0+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=d505e4692ff4ccf7500e87e061923c13",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -67013,7 +67556,7 @@
    "데이터 백엔드 개발자"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -68176,7 +68719,7 @@
   "location": "",
   "career": "경력5년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50408243?Oem_Code=C1&logpath=1&stext=B2B+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=8e0337d537cf177e6de3e6fff8b2c528",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50408243?Oem_Code=C1&logpath=1&stext=B2B+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=5&sc=630&traceId=2a9cd53c7ac8b09fca0a8eb961e40a63",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -68189,7 +68732,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-11-25",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -69026,7 +69569,7 @@
   "location": "",
   "career": "7년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/356344?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/356344?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -69056,7 +69599,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -69832,7 +70375,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "시너지",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55646821",
@@ -70708,7 +71251,7 @@
   "location": "",
   "career": "경력무관 11",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416755?Oem_Code=C1&logpath=1&stext=AI+%ED%94%84%EB%A1%A0%ED%8A%B8%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=5&sc=630&traceId=33bb9aa7d34e916edf8d609a41b699f6",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50416755?Oem_Code=C1&logpath=1&stext=AI+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=8&sc=630&traceId=fe8d586cf26246c9790d0372f659dcf7",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -70730,7 +71273,7 @@
    "LLM 프론트엔드 개발자"
   ],
   "first_seen": "2026-11-24",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -76294,7 +76837,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "에이치케이이노엔",
-  "stale": false
+  "stale": true
  },
  {
   "id": "remember:340545",
@@ -80939,7 +81482,7 @@
   "location": "",
   "career": "15년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/355334?postQuerySessionId=a7812ef1-932a-4ea7-96f0-36ede6534e4a&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/355334?postQuerySessionId=cf4cf081-1a34-46e8-b4f7-68be068efbf2&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -80959,7 +81502,7 @@
    "수처리"
   ],
   "first_seen": "2026-11-19",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 15,
   "career_max": null,
@@ -81123,7 +81666,7 @@
   "location": "",
   "career": "경력 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50384195?Oem_Code=C1&logpath=1&stext=AI+PL&listno=3&sc=630&traceId=27ca8e0b5a983614dc46d688c42502db",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50384195?Oem_Code=C1&logpath=1&stext=MLOps+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=20&sc=630&traceId=5a865a98131fc45d7aaac5d3bee173d6",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -81148,7 +81691,7 @@
    "MLOps 백엔드 개발자"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 1,
   "career_max": null,
@@ -82061,7 +82604,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/355155?postQuerySessionId=64b398d3-50e1-4d86-8dc2-75d8178dbcaf&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/355155?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -82099,7 +82642,7 @@
    "핀테크 PM"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -83405,7 +83948,7 @@
   "location": "",
   "career": "3년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/355290?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/355290?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -83446,7 +83989,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-11-18",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -89003,7 +89546,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "스크랩",
-  "stale": false
+  "stale": true
  },
  {
   "id": "jobkorea:50267087",
@@ -91448,7 +91991,7 @@
   "location": "",
   "career": "경력7년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362582?Oem_Code=C1&logpath=1&stext=%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+PO&listno=18&sc=630&traceId=23e4fc57533fac9749004d1e35777cc6",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50362582?Oem_Code=C1&logpath=1&stext=AI+PO&listno=9&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -91476,7 +92019,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-11-14",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -92015,7 +92558,7 @@
   "location": "",
   "career": "7년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/354010?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/354010?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -92035,7 +92578,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -92447,7 +92990,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "스크랩",
-  "stale": false
+  "stale": true
  },
  {
   "id": "jobkorea:50355379",
@@ -92495,7 +93038,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "스크랩",
-  "stale": false
+  "stale": true
  },
  {
   "id": "remember:331248",
@@ -92869,7 +93412,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/354004?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/354004?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -92903,7 +93446,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-11-13",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -93438,7 +93981,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50342782?Oem_Code=C1&logpath=1&stext=AI+PL&listno=6&sc=630&traceId=27ca8e0b5a983614dc46d688c42502db",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50342782?Oem_Code=C1&logpath=1&stext=AI+PM&listno=10&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -93472,7 +94015,7 @@
    "AI PO"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -93489,7 +94032,7 @@
   "location": "",
   "career": "신입",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50350013?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=5&sc=630&traceId=7666e7aeb3074bb4eec878c6ae4dd774",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50350013?Oem_Code=C1&logpath=1&stext=AI+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=4&sc=630&traceId=5cc8be42cfbb19f8745a5296812967b6",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -93517,7 +94060,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 0,
   "career_max": 1,
@@ -94113,7 +94656,7 @@
   "career_any": false,
   "score": 70,
   "company_key": "에이티움",
-  "stale": false
+  "stale": true
  },
  {
   "id": "saramin:55540716",
@@ -94597,7 +95140,7 @@
   "location": "",
   "career": "경력",
   "deadline": "상시채용",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333199?Oem_Code=C1&logpath=1&stext=%EA%B8%88%EC%9C%B5+%ED%92%80%EC%8A%A4%ED%83%9D+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=4&sc=630&traceId=6ea33e47321b08a0f3ffc937e5ba2afe",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50333199?Oem_Code=C1&logpath=1&stext=%ED%95%80%ED%85%8C%ED%81%AC+%EB%B0%B1%EC%97%94%EB%93%9C+%EA%B0%9C%EB%B0%9C%EC%9E%90&listno=16&sc=630&traceId=06a0e12c1831a70babd95e080ebfa0b1",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -94618,7 +95161,7 @@
    "핀테크 풀스택 개발자"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -95753,7 +96296,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/353950?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/353950?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -95777,7 +96320,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -95880,7 +96423,7 @@
   "location": "",
   "career": "경력 무관 ",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/354101?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/354101?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -95899,7 +96442,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -95916,7 +96459,7 @@
   "location": "",
   "career": "8년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/353816?postQuerySessionId=958662f4-5a53-432a-b7d6-a46baf25d189&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/353816?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -95938,7 +96481,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-11-12",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -96485,7 +97028,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/353850?postQuerySessionId=b15d2c11-28d2-450b-bf06-a14d747bd8f5&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/353850?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -96523,7 +97066,7 @@
    "프롭테크 PO"
   ],
   "first_seen": "2026-11-11",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -99299,7 +99842,7 @@
   "location": "",
   "career": "5년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/353357?postQuerySessionId=8a3abcc8-52f4-4805-a337-29058e87ca91&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/353357?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -99326,7 +99869,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -101174,7 +101717,7 @@
   "location": "",
   "career": "경력 무관",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/353527?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/353527?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -101193,7 +101736,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -101712,14 +102255,14 @@
    "mobility backend engineer"
   ],
   "first_seen": "2026-11-10",
-  "last_seen": "2026-12-06",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
   "career_any": false,
   "score": 70,
   "company_key": "cjoliveyoung",
-  "stale": true
+  "stale": false
  },
  {
   "id": "saramin:55503417",
@@ -113349,7 +113892,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/352770?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/352770?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -113373,7 +113916,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -113389,8 +113932,8 @@
   "company": "(주)인포유앤컴퍼니",
   "location": "",
   "career": "",
-  "deadline": "D-7",
-  "url": "https://career.rememberapp.co.kr/job/posting/352661?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/352661?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -113423,7 +113966,7 @@
    "커머스 UI/UX 디자이너"
   ],
   "first_seen": "2026-11-06",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -114009,7 +114552,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/352004?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/352004?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -114029,7 +114572,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -114046,7 +114589,7 @@
   "location": "",
   "career": "경력5년↑ 11",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50303457?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PO&listno=3&sc=630&traceId=4ad3b04157621c5cc57ca45c9820a5cd",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50303457?Oem_Code=C1&logpath=1&stext=%EB%AA%A8%EB%B9%8C%EB%A6%AC%ED%8B%B0+PM&listno=2&sc=630&traceId=e14479b20d9dfd85303f9367b4c4a3cd",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -114082,7 +114625,7 @@
    "모빌리티 PO"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -114212,7 +114755,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50303371?Oem_Code=C1&logpath=1&stext=LLM+%EC%84%9C%EB%B9%84%EC%8A%A4+%EA%B8%B0%ED%9A%8D&listno=11&sc=630&traceId=e247c07e596cb3e63d0609d008cb64ba",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50303371?Oem_Code=C1&logpath=1&stext=AI+PM&listno=4&sc=630&traceId=b2d6366a20117309ddd5a79855b21521",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -114247,7 +114790,7 @@
    "LLM 서비스 기획"
   ],
   "first_seen": "2026-11-05",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -117830,7 +118373,7 @@
   "location": "",
   "career": "경력 ",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/351365?postQuerySessionId=e13e4b10-54b9-4da6-91eb-4583944dc11e&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/351365?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -117857,7 +118400,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 6,
   "career_max": null,
@@ -120475,7 +121018,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/343647?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/343647?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -120494,7 +121037,7 @@
    "AI 백엔드 개발자"
   ],
   "first_seen": "2026-11-03",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -120858,7 +121401,7 @@
   "location": "",
   "career": "경력5년↑ 10",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50259100?PageGbn=HH&logpath=1&stext=MLOps+PM&listno=18&sc=630&traceId=c5ec7cb698e926dec8286af0fac0e4cb",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50259100?PageGbn=HH&logpath=1&stext=MLOps+PM&listno=20&sc=630&traceId=982914bf93c6ed92cbf926865830fb7e",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -120892,7 +121435,7 @@
    "MLOps PM"
   ],
   "first_seen": "2026-11-02",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -123799,7 +124342,7 @@
   "location": "",
   "career": "경력 무관 ",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/325624?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/325624?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -123814,7 +124357,7 @@
    "콘텐츠 백엔드 개발자"
   ],
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -124523,7 +125066,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/351064?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/351064?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -124558,7 +125101,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -124776,8 +125319,8 @@
   "company": "글로우업리즈(주)",
   "location": "",
   "career": "",
-  "deadline": "D-10",
-  "url": "https://career.rememberapp.co.kr/job/posting/343240?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-8",
+  "url": "https://career.rememberapp.co.kr/job/posting/343240?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -124790,7 +125333,7 @@
    "AI 플랫폼"
   ],
   "first_seen": "2026-10-31",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -125288,7 +125831,7 @@
   "location": "",
   "career": "경력5년↑ 10",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50268507?Oem_Code=C1&logpath=1&stext=%EC%97%90%EC%9D%B4%EC%A0%84%ED%8A%B8+PM&listno=10&sc=630&traceId=e6306df03d6210f30e36f02afb97ef7a",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50268507?Oem_Code=C1&logpath=1&stext=AI+PO&listno=6&sc=630&traceId=4bfa95072ecd1f7634752b1060543212",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -125328,7 +125871,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -126248,7 +126791,7 @@
   "location": "",
   "career": "경력 무관 ",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/350878?postQuerySessionId=64b398d3-50e1-4d86-8dc2-75d8178dbcaf&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/350878?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -126280,7 +126823,7 @@
    "핀테크 PM"
   ],
   "first_seen": "2026-10-30",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -126448,7 +126991,7 @@
   "career_any": false,
   "score": 80,
   "company_key": "cjoliveyoung",
-  "stale": false
+  "stale": true
  },
  {
   "id": "linkedin:4429713238",
@@ -129682,7 +130225,7 @@
   "location": "",
   "career": "3년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/315551?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/315551?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -129710,7 +130253,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 3,
   "career_max": null,
@@ -129726,8 +130269,8 @@
   "company": "(주)힐링페이퍼",
   "location": "",
   "career": "2년 이상",
-  "deadline": "D-6",
-  "url": "https://career.rememberapp.co.kr/job/posting/297309?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/297309?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -129761,7 +130304,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
@@ -129778,7 +130321,7 @@
   "location": "",
   "career": "7년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/329297?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/329297?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -129814,7 +130357,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -129864,7 +130407,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/339564?postQuerySessionId=570d4856-6156-4c5f-8fe9-c9d3c6c265f8&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/339564?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -129882,7 +130425,7 @@
    "커머스 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -129898,8 +130441,8 @@
   "company": "(주)위버스마인드",
   "location": "",
   "career": "",
-  "deadline": "D-6",
-  "url": "https://career.rememberapp.co.kr/job/posting/346644?postQuerySessionId=535451fe-567c-4eb2-81b9-53a0bbbbfd38&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/346644?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -129925,7 +130468,7 @@
    "에듀테크 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -130332,7 +130875,7 @@
   "location": "",
   "career": "경력5년↑ 10",
   "deadline": "",
-  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50260574?Oem_Code=C1&logpath=1&stext=AI+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=14&sc=630&traceId=1c5a93d2094053627129e992e526def5",
+  "url": "https://www.jobkorea.co.kr/Recruit/GI_Read/50260574?Oem_Code=C1&logpath=1&stext=%EC%BB%A4%EB%A8%B8%EC%8A%A4+UI%2FUX+%EB%94%94%EC%9E%90%EC%9D%B4%EB%84%88&listno=3&sc=630&traceId=d748d63d14a1c7f0caed540c4f9ed102",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -130346,7 +130889,7 @@
    "커머스 UI/UX 디자이너"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -130730,7 +131273,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/299724?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/299724?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -130762,7 +131305,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -130779,7 +131322,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/319758?postQuerySessionId=54215eaf-c4e7-4909-9c01-654d721db538&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/319758?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -130813,7 +131356,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -130830,7 +131373,7 @@
   "location": "",
   "career": "8년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/299720?postQuerySessionId=54215eaf-c4e7-4909-9c01-654d721db538&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/299720?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -130863,7 +131406,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 8,
   "career_max": null,
@@ -130880,7 +131423,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/314667?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/314667?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -130915,7 +131458,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -130932,7 +131475,7 @@
   "location": "",
   "career": "7년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/310772?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/310772?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -130963,7 +131506,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-29",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 7,
   "career_max": null,
@@ -132451,7 +132994,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/348690?postQuerySessionId=54215eaf-c4e7-4909-9c01-654d721db538&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/348690?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -132487,7 +133030,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": null,
   "career_max": null,
@@ -134674,7 +135217,7 @@
   "location": "",
   "career": "10년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/350265?postQuerySessionId=54215eaf-c4e7-4909-9c01-654d721db538&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/350265?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -134716,7 +135259,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 10,
   "career_max": null,
@@ -138564,7 +139107,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -138660,7 +139203,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -138692,7 +139235,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -138788,7 +139331,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 8,
   "career_max": null,
@@ -138852,7 +139395,7 @@
    "B2B 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -141681,7 +142224,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/287881?postQuerySessionId=d5e6976a-7846-4d0a-bb3e-b7dbdd8a342f&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/287881?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -141695,7 +142238,7 @@
    "커머스 프로덕트 디자이너"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -141871,7 +142414,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/344249?postQuerySessionId=a7812ef1-932a-4ea7-96f0-36ede6534e4a&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/344249?postQuerySessionId=cf4cf081-1a34-46e8-b4f7-68be068efbf2&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -141884,7 +142427,7 @@
    "수처리"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -144396,7 +144939,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/347663?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/347663?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -144416,7 +144959,7 @@
    "개발자 플랫폼 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -144584,7 +145127,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/349704?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/349704?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -144608,7 +145151,7 @@
    "AI 서비스 기획"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -144625,7 +145168,7 @@
   "location": "",
   "career": "5년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/349720?postQuerySessionId=54215eaf-c4e7-4909-9c01-654d721db538&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/349720?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -144665,7 +145208,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 5,
   "career_max": null,
@@ -144682,7 +145225,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/349103?postQuerySessionId=da8b0f77-b133-4e6a-bdc7-0c63b8f24b32&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/349103?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -144701,7 +145244,7 @@
    "데이터 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -144866,7 +145409,7 @@
   "location": "",
   "career": "8년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/348008?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/348008?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -144898,7 +145441,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 8,
   "career_max": null,
@@ -144955,7 +145498,7 @@
   "location": "",
   "career": "7년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/346814?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/346814?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -144981,7 +145524,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": 7,
   "career_max": null,
@@ -144998,7 +145541,7 @@
   "location": "",
   "career": "경력",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/331955?postQuerySessionId=54215eaf-c4e7-4909-9c01-654d721db538&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/331955?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -145033,7 +145576,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -145161,7 +145704,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/345207?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/345207?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -145187,7 +145730,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -145204,7 +145747,7 @@
   "location": "",
   "career": "",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/345205?postQuerySessionId=14c6e632-f89a-4266-be3c-a462526be4a9&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/345205?postQuerySessionId=109031cc-c454-467c-b902-4a8713d963fa&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-93de1a901b": {
     "domains": [
@@ -145230,7 +145773,7 @@
    "헬스케어 백엔드 개발자"
   ],
   "first_seen": "2026-10-28",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": false,
   "career_min": null,
   "career_max": null,
@@ -148769,7 +149312,7 @@
   "location": "",
   "career": "10년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/350067?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/350067?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -148790,7 +149333,7 @@
    "플랫폼 기획"
   ],
   "first_seen": "2026-10-26",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 10,
   "career_max": null,
@@ -160105,7 +160648,7 @@
   "location": "",
   "career": "5년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/348304?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/348304?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -160128,7 +160671,7 @@
    "플랫폼 기획"
   ],
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 5,
   "career_max": null,
@@ -162123,7 +162666,7 @@
   "location": "",
   "career": "6년 이상",
   "deadline": "",
-  "url": "https://career.rememberapp.co.kr/job/posting/337891?postQuerySessionId=2bfd78a3-1656-4410-b8e8-914db4414abb&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "url": "https://career.rememberapp.co.kr/job/posting/337891?postQuerySessionId=f54ba22f-c469-4f7d-8f6d-9049b42c0ff1&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-ai-platform-pm": {
     "domains": [
@@ -162151,7 +162694,7 @@
    "개발자 플랫폼"
   ],
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-24",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 6,
   "career_max": null,
@@ -162995,8 +163538,8 @@
   "company": "(주)누아",
   "location": "",
   "career": "2년 이상",
-  "deadline": "D-6",
-  "url": "https://career.rememberapp.co.kr/job/posting/344413?postQuerySessionId=8a3abcc8-52f4-4805-a337-29058e87ca91&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
+  "deadline": "D-5",
+  "url": "https://career.rememberapp.co.kr/job/posting/344413?postQuerySessionId=aaecc51b-9919-4b37-8a39-9d789f2b22a0&jdViewSource=inweb_list&channel=inweb_list&source=inweb_list&isHighlight=false",
   "room_hits": {
    "r-43f75fe724": {
     "domains": [
@@ -163027,7 +163570,7 @@
    "헬스케어 UI/UX 디자이너"
   ],
   "first_seen": "2026-10-19",
-  "last_seen": "2026-12-25",
+  "last_seen": "2026-12-26",
   "has_detail": true,
   "career_min": 2,
   "career_max": null,
