@@ -486,24 +486,48 @@
   ]
  },
  "위펀": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 352285,
   "jp_name": "(주)위펀",
   "rating": 2.7,
   "url": "https://www.jobplanet.co.kr/companies/352285/reviews",
-  "review_count": 294,
+  "review_count": 296,
   "overall": 2.7,
   "scores": {
    "복지/급여": 2.8,
-   "워라밸": 2.9,
+   "워라밸": 2.8,
    "사내문화": 2.7,
    "승진 기회": 2.7,
    "경영진": 2.2
   },
   "recommend_pct": 39.0,
   "ceo_pct": 43.0,
-  "growth_pct": 39.0,
+  "growth_pct": 40.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "디자인",
+    "status": "현직원",
+    "overall": 5,
+    "worklife": 4,
+    "compensation": 3,
+    "culture": 5,
+    "advancement": 4,
+    "management": 4,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "영업/제휴",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 3,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
    {
     "date": "2026. 12",
     "occupation": "서비스/고객지원",
@@ -539,30 +563,6 @@
     "advancement": 3,
     "management": 3,
     "recommend": true
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "서비스/고객지원",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 5,
-    "compensation": 5,
-    "culture": 2,
-    "advancement": 5,
-    "management": 1,
-    "recommend": false
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "마케팅/시장조사",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 2,
-    "compensation": 2,
-    "culture": 3,
-    "advancement": 2,
-    "management": 1,
-    "recommend": false
    }
   ]
  },
@@ -3396,7 +3396,7 @@
   ]
  },
  "인포그랩": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "스냅컴퍼니": {
@@ -3566,7 +3566,7 @@
   ]
  },
  "굿커리어": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 319151,
   "jp_name": "굿커리어",
   "rating": 3.5,
@@ -7573,7 +7573,7 @@
   ]
  },
  "헤루": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 389677,
   "jp_name": "(주)헤루",
   "rating": 3.1,
@@ -7674,7 +7674,7 @@
   "reviews": []
  },
  "위버로프트": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 369693,
   "jp_name": "위버로프트(주)",
   "rating": 2.9,
@@ -9691,24 +9691,36 @@
   ]
  },
  "빅크": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 392944,
   "jp_name": "(주)빅크",
   "rating": 3.1,
   "url": "https://www.jobplanet.co.kr/companies/392944/reviews",
-  "review_count": 36,
+  "review_count": 37,
   "overall": 3.1,
   "scores": {
    "복지/급여": 3.5,
    "워라밸": 3.2,
    "사내문화": 3.0,
-   "승진 기회": 3.3,
+   "승진 기회": 3.2,
    "경영진": 2.6
   },
-  "recommend_pct": 44.0,
-  "ceo_pct": 36.0,
-  "growth_pct": 31.0,
+  "recommend_pct": 43.0,
+  "ceo_pct": 35.0,
+  "growth_pct": 30.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "마케팅/시장조사",
+    "status": "현직원",
+    "overall": 3,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 3,
+    "advancement": 3,
+    "management": 2,
+    "recommend": false
+   },
    {
     "date": "2026. 12",
     "occupation": "디자인",
@@ -9756,18 +9768,6 @@
     "advancement": 1,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "미디어/홍보",
-    "status": "전직원",
-    "overall": 5,
-    "worklife": 4,
-    "compensation": 4,
-    "culture": 4,
-    "advancement": 3,
-    "management": 3,
-    "recommend": true
    }
   ]
  },
@@ -11092,7 +11092,7 @@
   ]
  },
  "hyundaiautoever(현대오토에버)": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "현대오토에버": {
@@ -18220,12 +18220,12 @@
   ]
  },
  "인투씨엔에스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 57780,
   "jp_name": "(주)인투씨엔에스",
   "rating": 2.6,
   "url": "https://www.jobplanet.co.kr/companies/57780/reviews",
-  "review_count": 61,
+  "review_count": 62,
   "overall": 2.6,
   "scores": {
    "복지/급여": 2.3,
@@ -18234,10 +18234,22 @@
    "승진 기회": 2.6,
    "경영진": 2.1
   },
-  "recommend_pct": 25.0,
+  "recommend_pct": 24.0,
   "ceo_pct": 34.0,
   "growth_pct": 18.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 4,
+    "management": 3,
+    "recommend": false
+   },
    {
     "date": "2026. 11",
     "occupation": "개발",
@@ -18284,18 +18296,6 @@
     "culture": 4,
     "advancement": 3,
     "management": 2,
-    "recommend": false
-   },
-   {
-    "date": "2026. 08",
-    "occupation": "기획/경영",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 4,
-    "compensation": 3,
-    "culture": 3,
-    "advancement": 3,
-    "management": 3,
     "recommend": false
    }
   ]
@@ -20765,12 +20765,12 @@
   "jp_id": null
  },
  "휴머스온": {
-  "fetched_at": "2026-12-05",
+  "fetched_at": "2026-12-31",
   "jp_id": 398783,
   "jp_name": "(주)휴머스온",
   "rating": 2.3,
   "url": "https://www.jobplanet.co.kr/companies/398783/reviews",
-  "review_count": 110,
+  "review_count": 111,
   "overall": 2.3,
   "scores": {
    "복지/급여": 2.4,
@@ -20783,6 +20783,18 @@
   "ceo_pct": 23.0,
   "growth_pct": 20.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 2,
+    "culture": 3,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
    {
     "date": "2026. 10",
     "occupation": "개발",
@@ -20830,18 +20842,6 @@
     "advancement": 1,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2026. 07",
-    "occupation": "개발",
-    "status": "전직원",
-    "overall": 2,
-    "worklife": 1,
-    "compensation": 1,
-    "culture": 2,
-    "advancement": 2,
-    "management": 1,
-    "recommend": false
    }
   ]
  },
@@ -20850,12 +20850,12 @@
   "jp_id": null
  },
  "퍼포먼스바이티비더블유에이": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 334860,
   "jp_name": "(주)퍼포먼스바이티비더블유에이",
   "rating": 2.8,
   "url": "https://www.jobplanet.co.kr/companies/334860/reviews",
-  "review_count": 135,
+  "review_count": 136,
   "overall": 2.8,
   "scores": {
    "복지/급여": 2.8,
@@ -20865,9 +20865,21 @@
    "경영진": 2.4
   },
   "recommend_pct": 45.0,
-  "ceo_pct": 44.0,
+  "ceo_pct": 43.0,
   "growth_pct": 26.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "마케팅/시장조사",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 1,
+    "compensation": 2,
+    "culture": 2,
+    "advancement": 3,
+    "management": 2,
+    "recommend": false
+   },
    {
     "date": "2026. 12",
     "occupation": "마케팅/시장조사",
@@ -20915,40 +20927,40 @@
     "advancement": 3,
     "management": 3,
     "recommend": false
-   },
-   {
-    "date": "2026. 10",
-    "occupation": "마케팅/시장조사",
-    "status": "현직원",
-    "overall": 2,
-    "worklife": 1,
-    "compensation": 2,
-    "culture": 1,
-    "advancement": 3,
-    "management": 1,
-    "recommend": true
    }
   ]
  },
  "인포시즈": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 408351,
   "jp_name": "(주)인포시즈",
-  "rating": 3.6,
+  "rating": 3.8,
   "url": "https://www.jobplanet.co.kr/companies/408351/reviews",
-  "review_count": 8,
-  "overall": 3.6,
+  "review_count": 9,
+  "overall": 3.8,
   "scores": {
-   "복지/급여": 4.0,
-   "워라밸": 3.5,
-   "사내문화": 3.5,
-   "승진 기회": 4.0,
-   "경영진": 3.6
+   "복지/급여": 4.1,
+   "워라밸": 3.7,
+   "사내문화": 3.7,
+   "승진 기회": 4.1,
+   "경영진": 3.8
   },
-  "recommend_pct": 63.0,
-  "ceo_pct": 63.0,
-  "growth_pct": 63.0,
+  "recommend_pct": 67.0,
+  "ceo_pct": 67.0,
+  "growth_pct": 67.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "현직원",
+    "overall": 5,
+    "worklife": 5,
+    "compensation": 5,
+    "culture": 5,
+    "advancement": 5,
+    "management": 5,
+    "recommend": true
+   },
    {
     "date": "2026. 12",
     "occupation": "기획/경영",
@@ -20972,18 +20984,6 @@
     "advancement": 1,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2026. 07",
-    "occupation": "개발",
-    "status": "현직원",
-    "overall": 5,
-    "worklife": 3,
-    "compensation": 5,
-    "culture": 5,
-    "advancement": 5,
-    "management": 5,
-    "recommend": true
    }
   ]
  },
@@ -21126,7 +21126,7 @@
   ]
  },
  "tving티빙": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "aumovio": {
@@ -22495,24 +22495,36 @@
   ]
  },
  "워트인텔리전스": {
-  "fetched_at": "2026-12-13",
+  "fetched_at": "2026-12-31",
   "jp_id": 316175,
   "jp_name": "(주)워트인텔리전스",
-  "rating": 2.3,
+  "rating": 2.2,
   "url": "https://www.jobplanet.co.kr/companies/316175/reviews",
-  "review_count": 15,
-  "overall": 2.3,
+  "review_count": 16,
+  "overall": 2.2,
   "scores": {
-   "복지/급여": 2.7,
-   "워라밸": 2.5,
+   "복지/급여": 2.6,
+   "워라밸": 2.4,
    "사내문화": 2.5,
-   "승진 기회": 2.6,
+   "승진 기회": 2.5,
    "경영진": 2.1
   },
-  "recommend_pct": 47.0,
-  "ceo_pct": 47.0,
-  "growth_pct": 40.0,
+  "recommend_pct": 44.0,
+  "ceo_pct": 44.0,
+  "growth_pct": 38.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "기획/경영",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 2,
+    "culture": 2,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
    {
     "date": "2026. 11",
     "occupation": "데이터",
@@ -22557,18 +22569,6 @@
     "worklife": 2,
     "compensation": 2,
     "culture": 2,
-    "advancement": 1,
-    "management": 1,
-    "recommend": false
-   },
-   {
-    "date": "2026. 10",
-    "occupation": "기획/경영",
-    "status": "전직원",
-    "overall": 1,
-    "worklife": 2,
-    "compensation": 2,
-    "culture": 1,
     "advancement": 1,
     "management": 1,
     "recommend": false
@@ -27342,7 +27342,7 @@
   ]
  },
  "에이엑스코어": {
-  "fetched_at": "2026-12-14",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "이지써멀": {
@@ -29346,7 +29346,7 @@
   "jp_id": null
  },
  "에버브레인써치": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 484670,
   "jp_name": "(주)에버브레인써치",
   "rating": 5.0,
@@ -29403,27 +29403,27 @@
   ]
  },
  "셀키에이아이": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "비나우": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 355962,
   "jp_name": "(주)비나우",
   "rating": 3.0,
   "url": "https://www.jobplanet.co.kr/companies/355962/reviews",
-  "review_count": 319,
+  "review_count": 322,
   "overall": 3.0,
   "scores": {
    "복지/급여": 4.0,
    "워라밸": 1.9,
-   "사내문화": 2.7,
+   "사내문화": 2.6,
    "승진 기회": 3.2,
    "경영진": 2.7
   },
   "recommend_pct": 47.0,
   "ceo_pct": 57.0,
-  "growth_pct": 49.0,
+  "growth_pct": 48.0,
   "reviews": [
    {
     "date": "2025. 03",
@@ -29650,12 +29650,12 @@
   ]
  },
  "에스씨케이컴퍼니": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 70749,
   "jp_name": "(주)에스씨케이컴퍼니",
   "rating": 3.3,
   "url": "https://www.jobplanet.co.kr/companies/70749/reviews",
-  "review_count": 8654,
+  "review_count": 8749,
   "overall": 3.3,
   "scores": {
    "복지/급여": 3.2,
@@ -29670,14 +29670,38 @@
   "reviews": [
    {
     "date": "2026. 12",
+    "occupation": "생산/제조",
+    "status": "전직원",
+    "overall": 4,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 4,
+    "advancement": 3,
+    "management": 2,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
     "occupation": "서비스/고객지원",
-    "status": "현직원",
-    "overall": 5,
-    "worklife": 5,
-    "compensation": 5,
-    "culture": 5,
-    "advancement": 5,
-    "management": 5,
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 2,
+    "management": 2,
     "recommend": true
    },
    {
@@ -29687,44 +29711,20 @@
     "overall": 3,
     "worklife": 3,
     "compensation": 4,
-    "culture": 3,
+    "culture": 4,
     "advancement": 4,
-    "management": 2,
+    "management": 1,
     "recommend": true
    },
    {
     "date": "2026. 12",
     "occupation": "서비스/고객지원",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 3,
-    "advancement": 3,
-    "management": 2,
-    "recommend": true
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "서비스/고객지원",
-    "status": "전직원",
-    "overall": 5,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 3,
-    "advancement": 2,
-    "management": 3,
-    "recommend": true
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "마케팅/시장조사",
     "status": "전직원",
     "overall": 4,
     "worklife": 4,
-    "compensation": 3,
+    "compensation": 4,
     "culture": 4,
-    "advancement": 3,
+    "advancement": 4,
     "management": 3,
     "recommend": true
    }
@@ -29812,7 +29812,7 @@
   ]
  },
  "같다": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 337281,
   "jp_name": "(주)같다",
   "rating": 2.3,
@@ -29978,7 +29978,7 @@
   ]
  },
  "닷어스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 411411,
   "jp_name": "(주)닷어스",
   "rating": 3.8,
@@ -30059,7 +30059,7 @@
   ]
  },
  "에쓰씨케이": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 66184,
   "jp_name": "(주)에쓰씨케이",
   "rating": 2.9,
@@ -30505,7 +30505,7 @@
   ]
  },
  "스카우트플랜": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 89398,
   "jp_name": "스카우트플랜(주)",
   "rating": 0.0,
@@ -30525,7 +30525,7 @@
   "reviews": []
  },
  "뉴클": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 533663,
   "jp_name": "뉴클",
   "rating": 0.0,
@@ -30545,7 +30545,7 @@
   "reviews": []
  },
  "에이치알비즈코리아": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 311019,
   "jp_name": "에이치알비즈코리아(주)",
   "rating": 4.0,
@@ -30611,7 +30611,7 @@
   ]
  },
  "핑크시슬리": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 332067,
   "jp_name": "(주)핑크시슬리",
   "rating": 2.9,
@@ -30761,24 +30761,48 @@
   ]
  },
  "미소정보기술": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 76565,
   "jp_name": "(주)미소정보기술",
   "rating": 2.7,
   "url": "https://www.jobplanet.co.kr/companies/76565/reviews",
-  "review_count": 188,
+  "review_count": 190,
   "overall": 2.7,
   "scores": {
    "복지/급여": 2.3,
    "워라밸": 3.3,
    "사내문화": 3.0,
-   "승진 기회": 2.8,
+   "승진 기회": 2.7,
    "경영진": 2.4
   },
   "recommend_pct": 28.0,
   "ceo_pct": 36.0,
   "growth_pct": 17.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "기획/경영",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 2,
+    "culture": 4,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "디자인",
+    "status": "현직원",
+    "overall": 3,
+    "worklife": 5,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 2,
+    "management": 2,
+    "recommend": false
+   },
    {
     "date": "2026. 12",
     "occupation": "개발",
@@ -30814,30 +30838,6 @@
     "advancement": 3,
     "management": 3,
     "recommend": true
-   },
-   {
-    "date": "2026. 10",
-    "occupation": "개발",
-    "status": "전직원",
-    "overall": 4,
-    "worklife": 4,
-    "compensation": 3,
-    "culture": 4,
-    "advancement": 4,
-    "management": 3,
-    "recommend": true
-   },
-   {
-    "date": "2026. 10",
-    "occupation": "개발",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 3,
-    "advancement": 3,
-    "management": 3,
-    "recommend": false
    }
   ]
  },
@@ -32730,12 +32730,12 @@
   "jp_id": null
  },
  "바잉스퀘어": {
-  "fetched_at": "2026-12-04",
+  "fetched_at": "2026-12-31",
   "jp_id": 377971,
   "jp_name": "(주)바잉스퀘어",
   "rating": 2.4,
   "url": "https://www.jobplanet.co.kr/companies/377971/reviews",
-  "review_count": 65,
+  "review_count": 68,
   "overall": 2.4,
   "scores": {
    "복지/급여": 2.4,
@@ -32746,8 +32746,32 @@
   },
   "recommend_pct": 22.0,
   "ceo_pct": 29.0,
-  "growth_pct": 20.0,
+  "growth_pct": 19.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "유통/무역",
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 2,
+    "compensation": 2,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "미디어/홍보",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 4,
+    "advancement": 3,
+    "management": 4,
+    "recommend": true
+   },
    {
     "date": "2026. 10",
     "occupation": "기획/경영",
@@ -32780,30 +32804,6 @@
     "worklife": 3,
     "compensation": 2,
     "culture": 2,
-    "advancement": 1,
-    "management": 1,
-    "recommend": false
-   },
-   {
-    "date": "2026. 08",
-    "occupation": "인사/총무",
-    "status": "현직원",
-    "overall": 1,
-    "worklife": 1,
-    "compensation": 3,
-    "culture": 1,
-    "advancement": 3,
-    "management": 1,
-    "recommend": false
-   },
-   {
-    "date": "2026. 08",
-    "occupation": "영업/제휴",
-    "status": "현직원",
-    "overall": 3,
-    "worklife": 1,
-    "compensation": 1,
-    "culture": 1,
     "advancement": 1,
     "management": 1,
     "recommend": false
@@ -46248,7 +46248,7 @@
   "jp_id": null
  },
  "업사이드": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 94730,
   "jp_name": "업사이드(주)",
   "rating": 2.6,
@@ -59489,7 +59489,7 @@
   "jp_id": null
  },
  "productmanager": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "ai국제물류스타트업여객프로젝트매니저(부산)": {
@@ -59789,12 +59789,12 @@
   ]
  },
  "매일유업": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 34919,
   "jp_name": "매일유업(주)",
   "rating": 3.0,
   "url": "https://www.jobplanet.co.kr/companies/34919/reviews",
-  "review_count": 846,
+  "review_count": 853,
   "overall": 3.0,
   "scores": {
    "복지/급여": 3.2,
@@ -59803,29 +59803,41 @@
    "승진 기회": 2.7,
    "경영진": 2.4
   },
-  "recommend_pct": 46.0,
+  "recommend_pct": 47.0,
   "ceo_pct": 44.0,
   "growth_pct": 24.0,
   "reviews": [
    {
     "date": "2026. 12",
-    "occupation": "생산/제조",
+    "occupation": "영업/제휴",
     "status": "전직원",
     "overall": 3,
-    "worklife": 1,
-    "compensation": 4,
+    "worklife": 3,
+    "compensation": 3,
     "culture": 3,
+    "advancement": 3,
+    "management": 3,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "공채",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 4,
+    "culture": 4,
     "advancement": 4,
     "management": 3,
     "recommend": true
    },
    {
     "date": "2026. 12",
-    "occupation": "생산/제조",
+    "occupation": "영업/제휴",
     "status": "현직원",
     "overall": 1,
-    "worklife": 1,
-    "compensation": 3,
+    "worklife": 2,
+    "compensation": 2,
     "culture": 1,
     "advancement": 1,
     "management": 1,
@@ -59833,44 +59845,32 @@
    },
    {
     "date": "2026. 12",
-    "occupation": "마케팅/시장조사",
-    "status": "현직원",
-    "overall": 2,
-    "worklife": 3,
-    "compensation": 4,
-    "culture": 3,
-    "advancement": 2,
-    "management": 2,
-    "recommend": false
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "마케팅/시장조사",
+    "occupation": "공채",
     "status": "전직원",
-    "overall": 3,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 2,
-    "advancement": 3,
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
     "management": 1,
     "recommend": false
    },
    {
-    "date": "2026. 11",
-    "occupation": "생산/제조",
+    "date": "2026. 12",
+    "occupation": "연구개발",
     "status": "전직원",
-    "overall": 3,
-    "worklife": 2,
-    "compensation": 3,
-    "culture": 2,
-    "advancement": 3,
-    "management": 2,
-    "recommend": false
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 5,
+    "culture": 5,
+    "advancement": 4,
+    "management": 4,
+    "recommend": true
    }
   ]
  },
  "디지털트윈서비스기획자(physicalai)": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "ai-native서비스기획자(productbuilder)": {
@@ -59894,7 +59894,7 @@
   "jp_id": null
  },
  "lidar모빌리티솔루션영업담당자": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "제조시스템모니터링ai전환과제pm/pl": {
@@ -59902,7 +59902,7 @@
   "jp_id": null
  },
  "aicloud영업": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "ai풀스택엔지니어": {
@@ -59914,15 +59914,15 @@
   "jp_id": null
  },
  "ai플랫폼프론트엔드개발자": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "프론트엔드웹개발자": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "커머스플랫폼유닛front-end": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "검색플랫폼개발자(front-end)": {
@@ -59934,7 +59934,7 @@
   "jp_id": null
  },
  "aibackendengineer": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "enterpriseai사업개발": {
@@ -60091,7 +60091,7 @@
   "jp_id": null
  },
  "드랩": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 537039,
   "jp_name": "(주)드랩",
   "rating": 0.0,
@@ -60111,12 +60111,12 @@
   "reviews": []
  },
  "리디": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 89631,
   "jp_name": "리디(주)",
   "rating": 3.2,
   "url": "https://www.jobplanet.co.kr/companies/89631/reviews",
-  "review_count": 550,
+  "review_count": 551,
   "overall": 3.2,
   "scores": {
    "복지/급여": 3.3,
@@ -60129,6 +60129,18 @@
   "ceo_pct": 49.0,
   "growth_pct": 35.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "미디어/홍보",
+    "status": "전직원",
+    "overall": 4,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 3,
+    "advancement": 3,
+    "management": 3,
+    "recommend": true
+   },
    {
     "date": "2026. 12",
     "occupation": "기획/경영",
@@ -60176,18 +60188,6 @@
     "advancement": 3,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "마케팅/시장조사",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 3,
-    "compensation": 2,
-    "culture": 4,
-    "advancement": 4,
-    "management": 1,
-    "recommend": true
    }
   ]
  },
@@ -60277,12 +60277,12 @@
   ]
  },
  "아이씨뱅큐": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 22439,
   "jp_name": "아이씨뱅큐(주)",
   "rating": 2.4,
   "url": "https://www.jobplanet.co.kr/companies/22439/reviews",
-  "review_count": 206,
+  "review_count": 207,
   "overall": 2.4,
   "scores": {
    "복지/급여": 2.5,
@@ -60561,7 +60561,7 @@
   ]
  },
  "디에이솔루션": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "차클컴퍼니(chaclecompany)": {
@@ -60731,24 +60731,36 @@
   ]
  },
  "텔러스헬스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 388436,
   "jp_name": "텔러스헬스(주)",
-  "rating": 3.4,
+  "rating": 3.3,
   "url": "https://www.jobplanet.co.kr/companies/388436/reviews",
-  "review_count": 59,
-  "overall": 3.4,
+  "review_count": 60,
+  "overall": 3.3,
   "scores": {
    "복지/급여": 2.6,
-   "워라밸": 2.7,
+   "워라밸": 2.8,
    "사내문화": 3.5,
    "승진 기회": 3.1,
    "경영진": 3.3
   },
-  "recommend_pct": 56.0,
-  "ceo_pct": 68.0,
-  "growth_pct": 44.0,
+  "recommend_pct": 55.0,
+  "ceo_pct": 67.0,
+  "growth_pct": 43.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "교육",
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 3,
+    "compensation": 2,
+    "culture": 2,
+    "advancement": 3,
+    "management": 2,
+    "recommend": false
+   },
    {
     "date": "2026. 12",
     "occupation": "영업/제휴",
@@ -60796,18 +60808,6 @@
     "advancement": 4,
     "management": 4,
     "recommend": true
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "기획/경영",
-    "status": "현직원",
-    "overall": 1,
-    "worklife": 1,
-    "compensation": 2,
-    "culture": 1,
-    "advancement": 1,
-    "management": 1,
-    "recommend": false
    }
   ]
  },
@@ -60926,7 +60926,7 @@
   ]
  },
  "오픈마루": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 358742,
   "jp_name": "오픈마루(주)",
   "rating": 3.4,
@@ -61177,7 +61177,7 @@
   ]
  },
  "헥토": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 421899,
   "jp_name": "(주)헥토",
   "rating": 3.4,
@@ -70449,13 +70449,13 @@
   ]
  },
  "리노커뮤니케이션즈": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 169371,
   "jp_name": "(주)리노커뮤니케이션즈",
-  "rating": 2.7,
+  "rating": 2.6,
   "url": "https://www.jobplanet.co.kr/companies/169371/reviews",
-  "review_count": 117,
-  "overall": 2.7,
+  "review_count": 118,
+  "overall": 2.6,
   "scores": {
    "복지/급여": 2.2,
    "워라밸": 3.2,
@@ -70465,8 +70465,20 @@
   },
   "recommend_pct": 31.0,
   "ceo_pct": 40.0,
-  "growth_pct": 9.0,
+  "growth_pct": 8.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
    {
     "date": "2026. 11",
     "occupation": "기획/경영",
@@ -70514,23 +70526,11 @@
     "advancement": 1,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2026. 07",
-    "occupation": "마케팅/시장조사",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 2,
-    "compensation": 1,
-    "culture": 2,
-    "advancement": 3,
-    "management": 1,
-    "recommend": false
    }
   ]
  },
  "지에스아이엘": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 55390,
   "jp_name": "지에스아이엘",
   "rating": 2.6,
@@ -70611,7 +70611,7 @@
   ]
  },
  "좋은사람들": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 55930,
   "jp_name": "(주)좋은사람들",
   "rating": 2.8,
@@ -70692,7 +70692,7 @@
   ]
  },
  "폴싯": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 404916,
   "jp_name": "(주)폴싯",
   "rating": 3.4,
@@ -70773,7 +70773,7 @@
   ]
  },
  "한국건설연구소": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 132798,
   "jp_name": "한국건설연구소(주)",
   "rating": 2.0,
@@ -70830,7 +70830,7 @@
   ]
  },
  "에스엠컬처앤콘텐츠": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 65724,
   "jp_name": "(주)에스엠컬처앤콘텐츠",
   "rating": 2.4,
@@ -70911,7 +70911,7 @@
   ]
  },
  "아크론": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 521054,
   "jp_name": "(주)아크론",
   "rating": 0.0,
@@ -70931,7 +70931,7 @@
   "reviews": []
  },
  "스페이스샘": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 555542,
   "jp_name": "(주)스페이스샘",
   "rating": 0.0,
@@ -70951,7 +70951,7 @@
   "reviews": []
  },
  "매니코어소프트": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 299619,
   "jp_name": "매니코어소프트(주)",
   "rating": 0.0,
@@ -70971,12 +70971,12 @@
   "reviews": []
  },
  "중앙대학교병원": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 10418,
   "jp_name": "중앙대학교병원",
   "rating": 3.1,
   "url": "https://www.jobplanet.co.kr/companies/10418/reviews",
-  "review_count": 296,
+  "review_count": 297,
   "overall": 3.1,
   "scores": {
    "복지/급여": 2.7,
@@ -70989,6 +70989,18 @@
   "ceo_pct": 41.0,
   "growth_pct": 12.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "의약",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 4,
+    "advancement": 3,
+    "management": 4,
+    "recommend": true
+   },
    {
     "date": "2026. 12",
     "occupation": "공채",
@@ -71036,28 +71048,16 @@
     "advancement": 3,
     "management": 3,
     "recommend": true
-   },
-   {
-    "date": "2026. 09",
-    "occupation": "의약",
-    "status": "전직원",
-    "overall": 4,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 3,
-    "advancement": 3,
-    "management": 3,
-    "recommend": true
    }
   ]
  },
  "한화생명보험": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 1987,
   "jp_name": "한화생명보험(주)",
   "rating": 3.0,
   "url": "https://www.jobplanet.co.kr/companies/1987/reviews",
-  "review_count": 886,
+  "review_count": 887,
   "overall": 3.0,
   "scores": {
    "복지/급여": 3.3,
@@ -71070,6 +71070,18 @@
   "ceo_pct": 42.0,
   "growth_pct": 14.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "금융/재무",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 4,
+    "advancement": 3,
+    "management": 4,
+    "recommend": true
+   },
    {
     "date": "2026. 12",
     "occupation": "디자인",
@@ -71117,23 +71129,11 @@
     "advancement": 3,
     "management": 3,
     "recommend": true
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "기획/경영",
-    "status": "현직원",
-    "overall": 4,
-    "worklife": 5,
-    "compensation": 4,
-    "culture": 4,
-    "advancement": 3,
-    "management": 4,
-    "recommend": true
    }
   ]
  },
  "메이크어스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 308083,
   "jp_name": "(주)메이크어스",
   "rating": 2.8,
@@ -71214,12 +71214,12 @@
   ]
  },
  "파마리서치": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 50615,
   "jp_name": "(주)파마리서치",
   "rating": 3.0,
   "url": "https://www.jobplanet.co.kr/companies/50615/reviews",
-  "review_count": 268,
+  "review_count": 273,
   "overall": 3.0,
   "scores": {
    "복지/급여": 3.6,
@@ -71229,15 +71229,39 @@
    "경영진": 2.6
   },
   "recommend_pct": 51.0,
-  "ceo_pct": 65.0,
+  "ceo_pct": 64.0,
   "growth_pct": 48.0,
   "reviews": [
    {
     "date": "2026. 12",
     "occupation": "생산관리/품질관리",
     "status": "현직원",
+    "overall": 3,
+    "worklife": 1,
+    "compensation": 4,
+    "culture": 3,
+    "advancement": 4,
+    "management": 3,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "생산관리/품질관리",
+    "status": "현직원",
+    "overall": 2,
+    "worklife": 2,
+    "compensation": 4,
+    "culture": 1,
+    "advancement": 2,
+    "management": 3,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "영업/제휴",
+    "status": "현직원",
     "overall": 4,
-    "worklife": 4,
+    "worklife": 2,
     "compensation": 4,
     "culture": 2,
     "advancement": 4,
@@ -71246,60 +71270,36 @@
    },
    {
     "date": "2026. 12",
-    "occupation": "생산관리/품질관리",
-    "status": "전직원",
-    "overall": 3,
+    "occupation": "마케팅/시장조사",
+    "status": "현직원",
+    "overall": 2,
     "worklife": 2,
     "compensation": 4,
-    "culture": 1,
-    "advancement": 1,
+    "culture": 2,
+    "advancement": 3,
     "management": 2,
     "recommend": false
    },
    {
-    "date": "2026. 11",
-    "occupation": "생산/제조",
-    "status": "현직원",
-    "overall": 1,
-    "worklife": 2,
-    "compensation": 5,
+    "date": "2026. 12",
+    "occupation": "영업/제휴",
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 1,
+    "compensation": 2,
     "culture": 1,
     "advancement": 3,
     "management": 3,
-    "recommend": false
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "마케팅/시장조사",
-    "status": "현직원",
-    "overall": 5,
-    "worklife": 5,
-    "compensation": 5,
-    "culture": 5,
-    "advancement": 5,
-    "management": 5,
-    "recommend": true
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "엔지니어링",
-    "status": "전직원",
-    "overall": 4,
-    "worklife": 1,
-    "compensation": 4,
-    "culture": 1,
-    "advancement": 3,
-    "management": 1,
     "recommend": false
    }
   ]
  },
  "힐링페이퍼(강남언니)": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "씨디알아이": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 401015,
   "jp_name": "(주)씨디알아이",
   "rating": 3.0,
@@ -71380,12 +71380,12 @@
   ]
  },
  "아이티아이즈": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 303591,
   "jp_name": "(주)아이티아이즈",
   "rating": 2.1,
   "url": "https://www.jobplanet.co.kr/companies/303591/reviews",
-  "review_count": 206,
+  "review_count": 207,
   "overall": 2.1,
   "scores": {
    "복지/급여": 2.3,
@@ -71396,8 +71396,20 @@
   },
   "recommend_pct": 19.0,
   "ceo_pct": 32.0,
-  "growth_pct": 15.0,
+  "growth_pct": 14.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
    {
     "date": "2026. 11",
     "occupation": "개발",
@@ -71445,28 +71457,16 @@
     "advancement": 3,
     "management": 2,
     "recommend": false
-   },
-   {
-    "date": "2026. 08",
-    "occupation": "개발",
-    "status": "전직원",
-    "overall": 3,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 3,
-    "advancement": 3,
-    "management": 3,
-    "recommend": false
    }
   ]
  },
  "윈큐브마케팅": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 92961,
   "jp_name": "(주)윈큐브마케팅",
   "rating": 2.9,
   "url": "https://www.jobplanet.co.kr/companies/92961/reviews",
-  "review_count": 102,
+  "review_count": 103,
   "overall": 2.9,
   "scores": {
    "복지/급여": 2.6,
@@ -71475,10 +71475,22 @@
    "승진 기회": 2.8,
    "경영진": 2.6
   },
-  "recommend_pct": 47.0,
+  "recommend_pct": 48.0,
   "ceo_pct": 57.0,
-  "growth_pct": 22.0,
+  "growth_pct": 21.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 5,
+    "compensation": 3,
+    "culture": 4,
+    "advancement": 3,
+    "management": 2,
+    "recommend": true
+   },
    {
     "date": "2026. 12",
     "occupation": "개발",
@@ -71526,27 +71538,15 @@
     "advancement": 3,
     "management": 3,
     "recommend": true
-   },
-   {
-    "date": "2026. 10",
-    "occupation": "유통/무역",
-    "status": "전직원",
-    "overall": 2,
-    "worklife": 5,
-    "compensation": 3,
-    "culture": 2,
-    "advancement": 1,
-    "management": 1,
-    "recommend": false
    }
   ]
  },
  "한국디앤아이": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "엔씨토피아": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 415226,
   "jp_name": "(주)엔씨토피아",
   "rating": 2.3,
@@ -71603,20 +71603,20 @@
   ]
  },
  "시어닥터": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "씨케이코어": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "더존비즈온": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 81407,
   "jp_name": "(주)더존비즈온",
   "rating": 2.4,
   "url": "https://www.jobplanet.co.kr/companies/81407/reviews",
-  "review_count": 1907,
+  "review_count": 1913,
   "overall": 2.4,
   "scores": {
    "복지/급여": 2.3,
@@ -71633,103 +71633,90 @@
     "date": "2026. 12",
     "occupation": "개발",
     "status": "전직원",
-    "overall": 5,
-    "worklife": 4,
-    "compensation": 4,
-    "culture": 4,
-    "advancement": 4,
-    "management": 4,
-    "recommend": true
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "개발",
-    "status": "현직원",
-    "overall": 3,
-    "worklife": 3,
-    "compensation": 4,
-    "culture": 4,
-    "advancement": 5,
-    "management": 2,
-    "recommend": true
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "개발",
-    "status": "현직원",
-    "overall": 3,
-    "worklife": 2,
-    "compensation": 3,
-    "culture": 4,
-    "advancement": 2,
-    "management": 1,
-    "recommend": true
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "인사/총무",
-    "status": "현직원",
-    "overall": 1,
+    "overall": 2,
     "worklife": 3,
     "compensation": 3,
-    "culture": 1,
-    "advancement": 2,
-    "management": 1,
-    "recommend": false
-   },
-   {
-    "date": "2026. 12",
-    "occupation": "개발",
-    "status": "전직원",
-    "overall": 4,
-    "worklife": 4,
-    "compensation": 3,
-    "culture": 5,
-    "advancement": 4,
+    "culture": 3,
+    "advancement": 3,
     "management": 3,
     "recommend": true
-   }
-  ]
- },
- "블루어드": {
-  "fetched_at": "2026-12-16",
-  "jp_id": null
- },
- "로로에프엔비": {
-  "fetched_at": "2026-12-16",
-  "jp_id": 488144,
-  "jp_name": "로로에프엔비(주)",
-  "rating": 1.0,
-  "url": "https://www.jobplanet.co.kr/companies/488144/reviews",
-  "review_count": 1,
-  "overall": 1.0,
-  "scores": {
-   "복지/급여": 1.0,
-   "워라밸": 1.0,
-   "사내문화": 1.0,
-   "승진 기회": 3.0,
-   "경영진": 1.0
-  },
-  "recommend_pct": 0.0,
-  "ceo_pct": 0.0,
-  "growth_pct": 0.0,
-  "reviews": [
+   },
    {
-    "date": "2026. 03",
-    "occupation": "",
+    "date": "2026. 12",
+    "occupation": "기획/경영",
     "status": "전직원",
     "overall": 1,
     "worklife": 1,
     "compensation": 1,
     "culture": 1,
-    "advancement": 3,
+    "advancement": 1,
     "management": 1,
     "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 5,
+    "compensation": 1,
+    "culture": 2,
+    "advancement": 1,
+    "management": 2,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "기획/경영",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "영업/제휴",
+    "status": "전직원",
+    "overall": 5,
+    "worklife": 5,
+    "compensation": 5,
+    "culture": 5,
+    "advancement": 5,
+    "management": 5,
+    "recommend": true
    }
   ]
  },
+ "블루어드": {
+  "fetched_at": "2026-12-31",
+  "jp_id": null
+ },
+ "로로에프엔비": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 488144,
+  "jp_name": "로로에프엔비(주)",
+  "rating": 0.0,
+  "url": "https://www.jobplanet.co.kr/companies/488144/reviews",
+  "review_count": 0,
+  "overall": 0.0,
+  "scores": {
+   "복지/급여": 0.0,
+   "워라밸": 0.0,
+   "사내문화": 0.0,
+   "승진 기회": 0.0,
+   "경영진": 0.0
+  },
+  "recommend_pct": 0.0,
+  "ceo_pct": 0.0,
+  "growth_pct": 0.0,
+  "reviews": []
+ },
  "현대자동문": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 225844,
   "jp_name": "(주)현대자동문",
   "rating": 3.4,
@@ -71810,16 +71797,16 @@
   ]
  },
  "보험계리법인지아컨설팅": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "지씨케어": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 83345,
   "jp_name": "(주)지씨케어",
   "rating": 2.3,
   "url": "https://www.jobplanet.co.kr/companies/83345/reviews",
-  "review_count": 399,
+  "review_count": 400,
   "overall": 2.3,
   "scores": {
    "복지/급여": 2.2,
@@ -71832,6 +71819,18 @@
   "ceo_pct": 30.0,
   "growth_pct": 22.0,
   "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "디자인",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 2,
+    "culture": 2,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
    {
     "date": "2026. 12",
     "occupation": "인사/총무",
@@ -71879,23 +71878,11 @@
     "advancement": 1,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2026. 11",
-    "occupation": "기획/경영",
-    "status": "전직원",
-    "overall": 1,
-    "worklife": 3,
-    "compensation": 3,
-    "culture": 1,
-    "advancement": 1,
-    "management": 3,
-    "recommend": false
    }
   ]
  },
  "엑스커머스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 402759,
   "jp_name": "(주)엑스커머스",
   "rating": 4.0,
@@ -71976,7 +71963,7 @@
   ]
  },
  "띵스파이어": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 363462,
   "jp_name": "(주)띵스파이어",
   "rating": 3.9,
@@ -72057,11 +72044,11 @@
   ]
  },
  "아이엔소프트": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "히츠": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 382201,
   "jp_name": "(주)히츠",
   "rating": 5.0,
@@ -72094,11 +72081,11 @@
   ]
  },
  "디블록그룹": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "위드로봇": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 15575,
   "jp_name": "위드로봇(주)",
   "rating": 4.0,
@@ -72179,11 +72166,11 @@
   ]
  },
  "리소리우스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "헤렌": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 329722,
   "jp_name": "(주)헤렌",
   "rating": 3.2,
@@ -72264,11 +72251,11 @@
   ]
  },
  "모에브인터내셔널": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "에이플러스엑스": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 387517,
   "jp_name": "(주)에이플러스엑스",
   "rating": 3.0,
@@ -72301,12 +72288,12 @@
   ]
  },
  "스킨푸드": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 70764,
   "jp_name": "(주)스킨푸드",
   "rating": 2.9,
   "url": "https://www.jobplanet.co.kr/companies/70764/reviews",
-  "review_count": 359,
+  "review_count": 360,
   "overall": 2.9,
   "scores": {
    "복지/급여": 2.8,
@@ -72382,7 +72369,7 @@
   ]
  },
  "이랜서": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 59119,
   "jp_name": "(주)이랜서",
   "rating": 3.5,
@@ -72463,16 +72450,16 @@
   ]
  },
  "지신": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "스페컴": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 111938,
   "jp_name": "스페컴(주)",
   "rating": 2.0,
   "url": "https://www.jobplanet.co.kr/companies/111938/reviews",
-  "review_count": 29,
+  "review_count": 30,
   "overall": 2.0,
   "scores": {
    "복지/급여": 1.9,
@@ -72481,9 +72468,9 @@
    "승진 기회": 2.0,
    "경영진": 1.9
   },
-  "recommend_pct": 14.0,
-  "ceo_pct": 28.0,
-  "growth_pct": 14.0,
+  "recommend_pct": 13.0,
+  "ceo_pct": 27.0,
+  "growth_pct": 13.0,
   "reviews": [
    {
     "date": "2025. 09",
@@ -72510,6 +72497,18 @@
     "recommend": true
    },
    {
+    "date": "2025. 02",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 2,
+    "worklife": 3,
+    "compensation": 2,
+    "culture": 3,
+    "advancement": 2,
+    "management": 2,
+    "recommend": false
+   },
+   {
     "date": "2024. 08",
     "occupation": "디자인",
     "status": "전직원",
@@ -72532,23 +72531,11 @@
     "advancement": 1,
     "management": 1,
     "recommend": false
-   },
-   {
-    "date": "2022. 01",
-    "occupation": "영업/제휴",
-    "status": "전직원",
-    "overall": 1,
-    "worklife": 1,
-    "compensation": 1,
-    "culture": 1,
-    "advancement": 1,
-    "management": 1,
-    "recommend": false
    }
   ]
  },
  "셀렉트스타": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": 389186,
   "jp_name": "셀렉트스타(주)",
   "rating": 3.2,
@@ -72629,7 +72616,7 @@
   ]
  },
  "enhans": {
-  "fetched_at": "2026-12-16",
+  "fetched_at": "2026-12-31",
   "jp_id": null
  },
  "팀제로코드": {
@@ -79926,6 +79913,516 @@
  },
  "hits": {
   "fetched_at": "2026-12-30",
+  "jp_id": null
+ },
+ "이글루코퍼레이션": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 59375,
+  "jp_name": "(주)이글루코퍼레이션",
+  "rating": 2.8,
+  "url": "https://www.jobplanet.co.kr/companies/59375/reviews",
+  "review_count": 1019,
+  "overall": 2.8,
+  "scores": {
+   "복지/급여": 2.2,
+   "워라밸": 3.0,
+   "사내문화": 2.6,
+   "승진 기회": 2.8,
+   "경영진": 2.2
+  },
+  "recommend_pct": 36.0,
+  "ceo_pct": 30.0,
+  "growth_pct": 9.0,
+  "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "현직원",
+    "overall": 3,
+    "worklife": 2,
+    "compensation": 2,
+    "culture": 3,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 4,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 4,
+    "management": 3,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 2,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "개발",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 4,
+    "compensation": 3,
+    "culture": 4,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "공채",
+    "status": "현직원",
+    "overall": 5,
+    "worklife": 4,
+    "compensation": 3,
+    "culture": 5,
+    "advancement": 4,
+    "management": 4,
+    "recommend": true
+   }
+  ]
+ },
+ "더베러푸드": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 187971,
+  "jp_name": "(주)더베러푸드",
+  "rating": 2.2,
+  "url": "https://www.jobplanet.co.kr/companies/187971/reviews",
+  "review_count": 31,
+  "overall": 2.2,
+  "scores": {
+   "복지/급여": 2.1,
+   "워라밸": 2.8,
+   "사내문화": 2.6,
+   "승진 기회": 2.4,
+   "경영진": 1.8
+  },
+  "recommend_pct": 19.0,
+  "ceo_pct": 42.0,
+  "growth_pct": 10.0,
+  "reviews": [
+   {
+    "date": "2026. 03",
+    "occupation": "영업/제휴",
+    "status": "현직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2025. 12",
+    "occupation": "금융/재무",
+    "status": "현직원",
+    "overall": 2,
+    "worklife": 2,
+    "compensation": 2,
+    "culture": 1,
+    "advancement": 2,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2025. 11",
+    "occupation": "유통/무역",
+    "status": "현직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 3,
+    "culture": 1,
+    "advancement": 5,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2025. 08",
+    "occupation": "생산/제조",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 2,
+    "compensation": 4,
+    "culture": 3,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
+   {
+    "date": "2025. 07",
+    "occupation": "영업/제휴",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 4,
+    "advancement": 4,
+    "management": 4,
+    "recommend": true
+   }
+  ]
+ },
+ "메디라인액티브코리아": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 346076,
+  "jp_name": "(주)메디라인액티브코리아",
+  "rating": 2.0,
+  "url": "https://www.jobplanet.co.kr/companies/346076/reviews",
+  "review_count": 69,
+  "overall": 2.0,
+  "scores": {
+   "복지/급여": 1.8,
+   "워라밸": 2.8,
+   "사내문화": 2.0,
+   "승진 기회": 2.2,
+   "경영진": 1.8
+  },
+  "recommend_pct": 16.0,
+  "ceo_pct": 32.0,
+  "growth_pct": 12.0,
+  "reviews": [
+   {
+    "date": "2026. 11",
+    "occupation": "생산/제조",
+    "status": "현직원",
+    "overall": 1,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 11",
+    "occupation": "연구개발",
+    "status": "전직원",
+    "overall": 5,
+    "worklife": 5,
+    "compensation": 2,
+    "culture": 5,
+    "advancement": 5,
+    "management": 5,
+    "recommend": true
+   },
+   {
+    "date": "2026. 10",
+    "occupation": "생산/제조",
+    "status": "현직원",
+    "overall": 1,
+    "worklife": 1,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 09",
+    "occupation": "생산/제조",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 5,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 09",
+    "occupation": "생산/제조",
+    "status": "현직원",
+    "overall": 1,
+    "worklife": 3,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   }
+  ]
+ },
+ "투피트": {
+  "fetched_at": "2026-12-31",
+  "jp_id": null
+ },
+ "고려휴먼스": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 144045,
+  "jp_name": "고려휴먼스(주)",
+  "rating": 2.9,
+  "url": "https://www.jobplanet.co.kr/companies/144045/reviews",
+  "review_count": 228,
+  "overall": 2.9,
+  "scores": {
+   "복지/급여": 2.5,
+   "워라밸": 3.2,
+   "사내문화": 2.8,
+   "승진 기회": 2.2,
+   "경영진": 2.6
+  },
+  "recommend_pct": 31.0,
+  "ceo_pct": 45.0,
+  "growth_pct": 10.0,
+  "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "인사/총무",
+    "status": "전직원",
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 2,
+    "culture": 5,
+    "advancement": 1,
+    "management": 5,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "전직원",
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 4,
+    "culture": 4,
+    "advancement": 4,
+    "management": 4,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 3,
+    "culture": 5,
+    "advancement": 3,
+    "management": 3,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 1,
+    "culture": 2,
+    "advancement": 1,
+    "management": 2,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "현직원",
+    "overall": 1,
+    "worklife": 5,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   }
+  ]
+ },
+ "모빌라이즈코리아(mobilizekoreacoltd)": {
+  "fetched_at": "2026-12-31",
+  "jp_id": null
+ },
+ "샌드박스네트워크": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 314301,
+  "jp_name": "(주)샌드박스네트워크",
+  "rating": 3.1,
+  "url": "https://www.jobplanet.co.kr/companies/314301/reviews",
+  "review_count": 547,
+  "overall": 3.1,
+  "scores": {
+   "복지/급여": 2.8,
+   "워라밸": 3.5,
+   "사내문화": 3.4,
+   "승진 기회": 2.9,
+   "경영진": 2.4
+  },
+  "recommend_pct": 44.0,
+  "ceo_pct": 41.0,
+  "growth_pct": 22.0,
+  "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "기획/경영",
+    "status": "전직원",
+    "overall": 3,
+    "worklife": 4,
+    "compensation": 2,
+    "culture": 3,
+    "advancement": 5,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "마케팅/시장조사",
+    "status": "전직원",
+    "overall": 4,
+    "worklife": 5,
+    "compensation": 2,
+    "culture": 4,
+    "advancement": 3,
+    "management": 4,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "미디어/홍보",
+    "status": "전직원",
+    "overall": 1,
+    "worklife": 5,
+    "compensation": 1,
+    "culture": 1,
+    "advancement": 1,
+    "management": 1,
+    "recommend": false
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "디자인",
+    "status": "현직원",
+    "overall": 5,
+    "worklife": 5,
+    "compensation": 5,
+    "culture": 5,
+    "advancement": 5,
+    "management": 5,
+    "recommend": true
+   },
+   {
+    "date": "2026. 12",
+    "occupation": "기획/경영",
+    "status": "전직원",
+    "overall": 5,
+    "worklife": 5,
+    "compensation": 4,
+    "culture": 5,
+    "advancement": 5,
+    "management": 4,
+    "recommend": true
+   }
+  ]
+ },
+ "링네트": {
+  "fetched_at": "2026-12-31",
+  "jp_id": null
+ },
+ "동부건설": {
+  "fetched_at": "2026-12-31",
+  "jp_id": 37946,
+  "jp_name": "동부건설(주)",
+  "rating": 3.2,
+  "url": "https://www.jobplanet.co.kr/companies/37946/reviews",
+  "review_count": 222,
+  "overall": 3.2,
+  "scores": {
+   "복지/급여": 3.1,
+   "워라밸": 2.8,
+   "사내문화": 3.1,
+   "승진 기회": 3.1,
+   "경영진": 2.4
+  },
+  "recommend_pct": 44.0,
+  "ceo_pct": 41.0,
+  "growth_pct": 25.0,
+  "reviews": [
+   {
+    "date": "2026. 12",
+    "occupation": "서비스/고객지원",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 4,
+    "compensation": 3,
+    "culture": 4,
+    "advancement": 4,
+    "management": 1,
+    "recommend": true
+   },
+   {
+    "date": "2026. 11",
+    "occupation": "엔지니어링",
+    "status": "현직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 4,
+    "culture": 2,
+    "advancement": 3,
+    "management": 2,
+    "recommend": true
+   },
+   {
+    "date": "2026. 10",
+    "occupation": "영업/제휴",
+    "status": "현직원",
+    "overall": 3,
+    "worklife": 3,
+    "compensation": 3,
+    "culture": 3,
+    "advancement": 3,
+    "management": 3,
+    "recommend": false
+   },
+   {
+    "date": "2026. 08",
+    "occupation": "엔지니어링",
+    "status": "현직원",
+    "overall": 4,
+    "worklife": 4,
+    "compensation": 4,
+    "culture": 4,
+    "advancement": 4,
+    "management": 3,
+    "recommend": true
+   },
+   {
+    "date": "2026. 08",
+    "occupation": "엔지니어링",
+    "status": "현직원",
+    "overall": 3,
+    "worklife": 2,
+    "compensation": 3,
+    "culture": 2,
+    "advancement": 3,
+    "management": 2,
+    "recommend": true
+   }
+  ]
+ },
+ "netty": {
+  "fetched_at": "2026-12-31",
+  "jp_id": null
+ },
+ "ltm": {
+  "fetched_at": "2026-12-31",
+  "jp_id": null
+ },
+ "agoda": {
+  "fetched_at": "2026-12-31",
   "jp_id": null
  }
 }
